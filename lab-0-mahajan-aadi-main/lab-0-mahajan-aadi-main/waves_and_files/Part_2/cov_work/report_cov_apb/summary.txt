@@ -1,0 +1,4 @@
+name                                     Block                Expression           Toggle               Statement            Fsm Average          Fsm Covered          Assertion            CoverGroup Average   CoverGroup Covered   
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+top                                      100.00% (4/4)        n/a                  19.70% (13/66)       n/a                  n/a                  n/a                  n/a                  n/a                  n/a                  
+|--inst_addr_segregator_proc             100.00% (3/3)        100.00% (3/3)        13.27% (13/98)       n/a                  n/a                  n/a                  n/a                  n/a                  n/a                  

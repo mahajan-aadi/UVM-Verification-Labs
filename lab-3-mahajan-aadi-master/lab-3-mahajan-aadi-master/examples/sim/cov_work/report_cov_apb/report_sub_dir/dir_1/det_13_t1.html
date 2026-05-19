@@ -1,0 +1,251 @@
+<HTML>
+<HEAD>
+<link type="text/css" rel="stylesheet" href="../../imc.css"></link>
+<script type="text/javascript" src="../../sortable.js"></script>
+<TITLE>IMC Report: cov_work/report_cov_apb</TITLE></HEAD>
+<BODY>
+<A NAME="_topcov"></A>
+<P class="summary_title">Coverage   Summary Report, Instance-Based</P>
+
+<P class="fs"><A STYLE="float: left" class="namet" HREF="../../index.html">Top Level Summary</A><A STYLE="float: right" class="namet" HREF="../../legend.html">Legend and Help</A></P>
+<BR>
+<TABLE class="detail_header"><TR class="detail"><TD>
+
+<B>Instance name: </B><A HREF="../dir_1/summ_0_t1.html" class="namet">top</A><A HREF="../dir_1/summ_10_t1.html" class="namet">.inst_cache_lv2_ip</A>.inst_arbiter<BR>
+
+<B>Type name: </B>lrs_arbiter<BR>
+
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR>
+
+</TD></TR></TABLE>
+
+<BR>
+<P class="subtitle">Coverage Summary Report, Instance-Based</P>
+<TABLE class="sortable sml summary_table" id="totalTable">
+
+
+<TR><TH class="wht">Block</TH>
+<TH class="wht">Expression</TH>
+<TH class="wht">Toggle</TH>
+<TH class="wht">Statement</TH>
+<TH class="wht">Fsm</TH>
+<TH class="wht">Fsm Covered</TH>
+<TH class="wht">Assertion</TH>
+<TH class="wht">CoverGroup</TH>
+<TH class="wht">CoverGroup Covered</TH>
+<TH class="wht">name</TH>
+
+</TR>
+
+<TR><TD class="range75to79"><A HREF="#_Blockcov">78.57%&nbsp;(33/42)</A></TD>
+<TD class="rangenone">n/a</TD>
+<TD class="range25to29"><A HREF="#_Togglecov">28.13%&nbsp;(9/32)</A></TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="namecell">inst_arbiter</TD>
+
+</TR>
+
+
+</TABLE>
+<BR><BR><A NAME="_Blockcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Block Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR><B>Number of covered blocks: </B>33 of 42<BR>
+<B>Number of uncovered blocks: </B>9 of 42<BR>
+<B>Number of excluded blocks: </B>0<BR>
+<B>Number of unreachable blocks: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Count  Block Line  Kind                 Origin Source Code                    
+------------------------------------------------------------------------------
+1      1     37    code block           35     val = 4;                       
+1      2     38    code block           38     for (int i=0;i&lt;4;i++) begin 
+1      3     38    code block           38     for (int i=0;i&lt;4;i++) begin 
+1      4     39    true part of         39     if(bus_lv1_lv2_req_proc[queue[i]]== 1'b1) begin 
+1      5     39    implicit else        39     if(bus_lv1_lv2_req_proc[queue[i]]== 1'b1) begin 
+1      6     44    code block           38     return val;                    
+1      7     44    code block           44     return val;                    
+0      8     48    code block           47     for(int i=0; i&lt;=3;i++)begin 
+0      9     48    code block           48     for(int i=0; i&lt;=3;i++)begin 
+1      10    56    code block           53     for(int i=0;i&lt;4;i++)begin   
+1      11    56    code block           56     for(int i=0;i&lt;4;i++)begin   
+1      12    57    true part of         57     if(val == queue[i]) begin      
+1      13    57    implicit else        57     if(val == queue[i]) begin      
+1      14    64    code block           53     temp = queue[k];               
+1      15    65    code block           53     for (int i=k; i&lt;3; i++) begin 
+1      16    65    code block           65     for (int i=k; i&lt;3; i++) begin 
+1      17    68    code block           53     queue[3] = temp;               
+1      18    73    code block           73     initial begin                  
+1      19    85    code block           85     always@(posedge clk) begin     
+1      20    86    true part of         86     if(!proc_gnt_any) begin        
+1      21    89    true part of         89     if(gnt_sig &lt;= 3) begin      
+1      22    89    implicit else        89     if(gnt_sig &lt;= 3) begin      
+1      23    94    false part of        86     else if(drop_proc)begin        
+1      24    94    true part of         94     else if(drop_proc)begin        
+1      25    94    implicit else        94     else if(drop_proc)begin        
+1      26    101   code block           101    always@(posedge clk) begin     
+1      27    103   true part of         103    if(!snoop_gnt_any) begin       
+1      28    104   true part of         104    if(!proc_gnt_any) begin        
+1      29    108   false part of        104    else begin                     
+0      30    112   true part of         111    bus_lv1_lv2_gnt_snoop_pre[0] &lt;= 1'b1; 
+1      31    113   false part of        111    else if(bus_lv1_lv2_req_snoop[1] == 1'b1) 
+0      32    114   true part of         113    bus_lv1_lv2_gnt_snoop_pre[1] &lt;= 1'b1; 
+1      33    115   false part of        113    else if(bus_lv1_lv2_req_snoop[2] == 1'b1) 
+0      34    116   true part of         115    bus_lv1_lv2_gnt_snoop_pre[2] &lt;= 1'b1; 
+1      35    117   false part of        115    else if(bus_lv1_lv2_req_snoop[3] == 1'b1) 
+0      36    118   true part of         117    bus_lv1_lv2_gnt_snoop_pre[3] &lt;= 1'b1; 
+1      37    119   false part of        117    else if(bus_lv1_lv2_req_lv2 == 1'b1) 
+1      38    120   true part of         119    bus_lv1_lv2_gnt_lv2_pre &lt;= 1'b1; 
+1      39    119   implicit else        119    else if(bus_lv1_lv2_req_lv2 == 1'b1) 
+0      40    123   false part of        103    end else if(drop_snoop)begin   
+0      41    123   true part of         123    end else if(drop_snoop)begin   
+0      42    123   implicit else        123    end else if(drop_snoop)begin   
+
+</PRE>
+<A NAME="_Expressioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Expression Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR><B>Number of covered expressions: </B>0 of 0<BR>
+<B>Number of uncovered expressions: </B>0 of 0<BR>
+<B>Number of excluded expressions: </B>0<BR>
+<B>Number of unreachable expressions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+index  | grade         | line   | expression                                         
+-------------------------------------------------------------------------------------
+
+
+0 items found
+
+</PRE>
+<A NAME="_Togglecov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Toggle Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR><B>Number of covered signal bits: </B>9 of 32<BR>
+<B>Number of uncovered signal bits: </B>23 of 32<BR>
+<B>Number of excluded signal bits: </B>0<BR>
+<B>Number of unreachable signal bits: </B>0<BR>
+<B>Number of signal bits partially toggled(rise): </B>0 of 32<BR>
+<B>Number of signal bits partially toggled(fall): </B>0 of 32<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          clk                       
+0          0          0          bus_lv1_lv2_gnt_proc[3]   
+0          0          0          bus_lv1_lv2_gnt_proc[2]   
+0          0          0          bus_lv1_lv2_gnt_proc[1]   
+1          1          1          bus_lv1_lv2_gnt_proc[0]   
+0          0          0          bus_lv1_lv2_req_proc[3]   
+0          0          0          bus_lv1_lv2_req_proc[2]   
+0          0          0          bus_lv1_lv2_req_proc[1]   
+1          1          1          bus_lv1_lv2_req_proc[0]   
+0          0          0          bus_lv1_lv2_gnt_snoop[3]  
+0          0          0          bus_lv1_lv2_gnt_snoop[2]  
+0          0          0          bus_lv1_lv2_gnt_snoop[1]  
+0          0          0          bus_lv1_lv2_gnt_snoop[0]  
+0          0          0          bus_lv1_lv2_req_snoop[3]  
+0          0          0          bus_lv1_lv2_req_snoop[2]  
+0          0          0          bus_lv1_lv2_req_snoop[1]  
+0          0          0          bus_lv1_lv2_req_snoop[0]  
+1          1          1          bus_lv1_lv2_gnt_lv2       
+1          1          1          bus_lv1_lv2_req_lv2       
+1          1          1          proc_gnt_any              
+0          0          0          snoop_gnt_any             
+1          1          1          drop_proc                 
+0          0          0          drop_snoop                
+1          1          1          bus_lv1_lv2_gnt_lv2_pre   
+0          0          0          bus_lv1_lv2_gnt_proc_pre[3] 
+0          0          0          bus_lv1_lv2_gnt_proc_pre[2] 
+0          0          0          bus_lv1_lv2_gnt_proc_pre[1] 
+1          1          1          bus_lv1_lv2_gnt_proc_pre[0] 
+0          0          0          bus_lv1_lv2_gnt_snoop_pre[3] 
+0          0          0          bus_lv1_lv2_gnt_snoop_pre[2] 
+0          0          0          bus_lv1_lv2_gnt_snoop_pre[1] 
+0          0          0          bus_lv1_lv2_gnt_snoop_pre[0] 
+
+</PRE>
+<A NAME="_Fsmcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Fsm Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>
+<A NAME="_Assertioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Assertion Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR><B>Number of covered assertions: </B>0 of 0<BR>
+<B>Number of uncovered assertions: </B>0 of 0<BR>
+<B>Number of excluded assertions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Finished Failed Assertion                      Line  Source Code                    
+------------------------------------------------------------------------------------
+
+0 items found
+
+</PRE>
+<A NAME="_CoverGroupcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR CoverGroup Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.inst_cache_lv2_ip.inst_arbiter<BR>
+<B>Type name: </B>lrs_arbiter<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv</A><BR><B>Number of covered cover bins: </B>0 of 0<BR>
+<B>Number of uncovered cover bins: </B>0 of 0<BR>
+<B>Number of excluded cover bins: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>

@@ -1,0 +1,17 @@
+Student: Mahajan, Aadi
+GitHub: mahajan-aadi
+Total: 100
+
++------------+-----------------+---------+
+| TODO       | Marks           | Comment |
++------------+-----------------+---------+
+| Unnamed: 0 | Mahajan, Aadi/0 |         |
+| TODO 1     | 25/25           |         |
+| TODO 2     | 20/20           |         |
+| TODO 3     | 20/20           |         |
+| TODO 4     | 25/25           |         |
+| TODO 5     | 10/10           |         |
++------------+-----------------+---------+
+
+Global comments:
+(none)

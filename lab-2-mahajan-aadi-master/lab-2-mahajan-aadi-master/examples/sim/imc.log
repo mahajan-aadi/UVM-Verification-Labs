@@ -1,0 +1,6 @@
+IMC(64): 22.03-s001: (c) Copyright 1995-2022 Cadence Design Systems Inc - Simulator version: 22.03-s012 - Coverage engine version: 22.03-s012
+imc: *I,RUNLD: Successfully loaded run cov_work/scope/ALL.
+Starting gui mode
+imc: *I,RUNLD: Successfully loaded run /home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/cov_work/scope/test.
+imc'. Check if the directory has read permission, and rerun the command	   
+imc: *E,INVDM: Valid model file not found for run directory cov_work/scope/ALLimc. Specify a valid run directory with correct ucm, ucd files and rerun the command.

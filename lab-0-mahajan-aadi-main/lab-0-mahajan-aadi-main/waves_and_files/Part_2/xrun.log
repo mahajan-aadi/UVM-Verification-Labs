@@ -1,0 +1,75 @@
+xrun: 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun	22.03-s012: Started on Jan 14, 2026 at 23:54:48 CST
+xrun
+	-f xrun.f
+		+access+rwc
+		-timescale 1ns/1ns
+		-coverage A
+		-covoverwrite
+		-input ../uvm/waves.tcl
+		-incdir ../design/common
+		../design/common/addr_segregator_proc.sv
+		../uvm/top.sv
+file: ../design/common/addr_segregator_proc.sv
+	module worklib.addr_segregator_proc:sv
+		errors: 0, warnings: 0
+file: ../uvm/top.sv
+	module worklib.top:sv
+		errors: 0, warnings: 0
+xmvlog: *W,SPDUSD: Include directory ../design/common given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		top
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+	Extracting FSMs for coverage:
+		worklib.addr_segregator_proc
+		worklib.top
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+	Generating native compiled code:
+		worklib.addr_segregator_proc:sv <0x0cb67662>
+			streams:   2, words:  2569
+		worklib.top:sv <0x23f06d92>
+			streams:   4, words:  3983
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:               7       7
+		Scalar wires:            2       -
+		Vectored wires:          4       -
+		Always blocks:           1       1
+		Initial blocks:          2       2
+		Pseudo assignments:      3       3
+		Simulation timescale:  1ns
+	Writing initial simulation snapshot: worklib.top:sv
+Loading snapshot worklib.top:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /opt/coe/cadence/XCELIUM/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create top -depth all -tasks -functions -all -database waves -waveform
+xmsim: *W,PRFRTNEV: (-FUNCTION) Database must be opened in -EVENT mode to capture calling scope data.
+Created probe 1
+xcelium> 
+xcelium> run
+Simulation complete via $finish(1) at time 30 NS + 0
+../uvm/top.sv:51         #10 $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top(top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_1ec5087e_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_1ec5087e_00000000.ucd
+TOOL:	xrun	22.03-s012: Exiting on Jan 14, 2026 at 23:54:51 CST  (total: 00:00:03)

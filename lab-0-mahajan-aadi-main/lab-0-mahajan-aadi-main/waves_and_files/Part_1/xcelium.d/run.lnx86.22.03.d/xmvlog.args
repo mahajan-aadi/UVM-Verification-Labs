@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx86.22.03.d
+-RUNMODE
+-INCDIR
+/home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl
+-DEFINE
+ABVIP_SIM
+/home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl/apb_master.v
+/home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/top.v
+-sv
+-assert
+-CDSLIB
+./xcelium.d/run.lnx86.22.03.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx86.22.03.d/hdlrun.var
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx86.22.03.d/xllibs
+-ALLOWUNBOUND
+-hastop

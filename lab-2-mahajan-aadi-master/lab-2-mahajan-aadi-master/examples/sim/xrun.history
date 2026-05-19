@@ -1,0 +1,12 @@
+s1(29Jan2026:03:02:23):  xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 -define TEST4 
+s2(29Jan2026:03:12:55):  xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 -define TEST4 
+s3(29Jan2026:15:46:17):  xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 -define TEST4 
+s4(29Jan2026:15:47:24):  xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 -define TEST4 +gui 
+s5(29Jan2026:16:32:24):  xrun -f xrun.f -define TEST5 
+s6(29Jan2026:16:38:22):  xrun -f xrun.f -define TEST5 
+s7(29Jan2026:16:39:45):  xrun -f xrun.f -define TEST5 +gui 
+s8(01Feb2026:14:12:40):  xrun -f xrun.f -define TEST5_1 TEST5_2 TEST5_3 
+s9(01Feb2026:14:13:53):  xrun -f xrun.f -define TEST5_1 -define TEST5_2 -define TEST5_3 
+s10(01Feb2026:14:15:06):  xrun -f xrun.f -define TEST5_1 -define TEST5_2 -define TEST5_3 -gui 
+s11(02Feb2026:21:07:55):  xrun -f xrun.f -define TEST5 
+s12(02Feb2026:21:18:35):  xrun -f xrun.f -define TEST5 

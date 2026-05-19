@@ -1,0 +1,10 @@
+List of CCF files applied
+=================================
+
+File Name:
+   /home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/cov_conf.ccf
+File content:
+   set_toggle_includez
+   set_covergroup -new_instance_reporting
+
+

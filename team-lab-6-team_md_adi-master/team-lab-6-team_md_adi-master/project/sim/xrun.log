@@ -1,0 +1,542 @@
+xrun: 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun	22.03-s012: Started on Mar 16, 2026 at 15:26:08 CDT
+xrun
+	-f run_mc.f
+		+access+rwc
+		-timescale 1ns/1ns
+		-gui
+		-coverage A
+		-covoverwrite
+		-covfile ./cov_conf.ccf
+		-input ../uvm/waves.tcl
+		+UVM_VERBOSITY=UVM_LOW
+		-uvmhome /opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv
+		+UVM_TESTNAME=five_trans_test
+		-f file_list.f
+			-incdir ../uvm
+			-incdir ../test
+			../design/lv2/def_lv2.sv
+			../design/common/addr_segregator_proc.svp
+			../design/lv2/lru_block_lv2.svp
+			../design/common/blk_hit_proc_md.svp
+			../design/common/access_blk_proc_md.svp
+			../design/common/free_blk_md.svp
+			../design/common/blk_to_be_accessed_md.svp
+			../design/lv2/addr_segregator_proc_lv2.svp
+			../design/lv2/main_func_lv2.svp
+			../design/lv2/cache_block_lv2.svp
+			../design/lv2/cache_controller_lv2.svp
+			../design/lv2/cache_wrapper_lv2.sv
+			../design/lv1/def_lv1.sv
+			../design/lv1/access_blk_snoop_md.svp
+			../design/lv1/addr_segregator_snoop.svp
+			../design/lv1/blk_hit_snoop_md.svp
+			../design/lv1/blk_to_be_accessed_snoop_md.svp
+			../design/lv1/lru_block_lv1.svp
+			../design/lv1/mesi_fsm_lv1.svp
+			../design/lv1/main_func_lv1_il.svp
+			../design/lv1/main_func_lv1_dl.svp
+			../design/lv1/cache_controller_lv1_il.svp
+			../design/lv1/cache_controller_lv1_dl.svp
+			../design/lv1/cache_block_lv1_il.svp
+			../design/lv1/cache_block_lv1_dl.svp
+			../design/lv1/cache_wrapper_lv1_il.svp
+			../design/lv1/cache_wrapper_lv1_dl.svp
+			../design/lv1/cache_lv1_unicore.sv
+			../design/lv1/cache_lv1_multicore.sv
+			../design/cache_top.sv
+			../gold/memory.sv
+			../gold/lrs_arbiter.sv
+			../uvm/cpu_lv1_interface.sv
+			../uvm/system_bus_interface.sv
+			../uvm/cpu_apb_interface.sv
+			../uvm/lv2_apb_interface.sv
+			../uvm/cpu_pkg.sv
+			../uvm/top.sv
+
+   User defined plus("+") options:
+	+UVM_VERBOSITY=UVM_LOW
+
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/coe/cadence/XCELIUM/tools/xcelium/files/xmsimrc
+xcelium> source /opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv/files/tcl/uvm_sim.tcl
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create top -depth all -tasks -functions -all -database waves -waveform
+xmsim: *W,PRWFD: Only the signals/variables having immediate scope 'top' will be added to the waveform viewer.
+xmsim: *W,PRFRTNEV: (-FUNCTION) Database must be opened in -EVENT mode to capture calling scope data.
+xmsim: *W,PRLDYN: The design contains dynamic objects. The "-all" option excludes dynamic objects to improve performance. To enable probing of dynamic objects the "-all -dynamic" options should be added to the probe command.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+Created probe 1
+xcelium> 
+xcelium> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (22.03-s012)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO ../uvm/top.sv(256) @ 0: reporter [TOP] Starting UVM test
+UVM_INFO @ 0: reporter [RNTST] Running test five_trans_test...
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                       Type                     Size  Value     
+--------------------------------------------------------------------
+uvm_test_top               five_trans_test          -     @2801     
+  tb                       env                      -     @2860     
+    cpu[0]                 cpu_agent_c              -     @2903     
+      driver               cpu_driver_c             -     @4119     
+        rsp_port           uvm_analysis_port        -     @4218     
+        seq_item_port      uvm_seq_item_pull_port   -     @4169     
+      monitor              cpu_monitor_c            -     @3401     
+        mon_out            uvm_analysis_port        -     @3450     
+      sequencer            cpu_sequencer_c          -     @3430     
+        rsp_export         uvm_analysis_export      -     @3538     
+        seq_item_export    uvm_seq_item_pull_imp    -     @4088     
+        arbitration_queue  array                    0     -         
+        lock_queue         array                    0     -         
+        num_last_reqs      integral                 32    'd1       
+        num_last_rsps      integral                 32    'd1       
+      is_active            uvm_active_passive_enum  1     UVM_ACTIVE
+    cpu[1]                 cpu_agent_c              -     @2933     
+      driver               cpu_driver_c             -     @4977     
+        rsp_port           uvm_analysis_port        -     @5072     
+        seq_item_port      uvm_seq_item_pull_port   -     @5024     
+      monitor              cpu_monitor_c            -     @4274     
+        mon_out            uvm_analysis_port        -     @4322     
+      sequencer            cpu_sequencer_c          -     @4352     
+        rsp_export         uvm_analysis_export      -     @4407     
+        seq_item_export    uvm_seq_item_pull_imp    -     @4947     
+        arbitration_queue  array                    0     -         
+        lock_queue         array                    0     -         
+        num_last_reqs      integral                 32    'd1       
+        num_last_rsps      integral                 32    'd1       
+      is_active            uvm_active_passive_enum  1     UVM_ACTIVE
+    cpu[2]                 cpu_agent_c              -     @2963     
+      driver               cpu_driver_c             -     @5824     
+        rsp_port           uvm_analysis_port        -     @5919     
+        seq_item_port      uvm_seq_item_pull_port   -     @5871     
+      monitor              cpu_monitor_c            -     @5121     
+        mon_out            uvm_analysis_port        -     @5169     
+      sequencer            cpu_sequencer_c          -     @5199     
+        rsp_export         uvm_analysis_export      -     @5254     
+        seq_item_export    uvm_seq_item_pull_imp    -     @5794     
+        arbitration_queue  array                    0     -         
+        lock_queue         array                    0     -         
+        num_last_reqs      integral                 32    'd1       
+        num_last_rsps      integral                 32    'd1       
+      is_active            uvm_active_passive_enum  1     UVM_ACTIVE
+    cpu[3]                 cpu_agent_c              -     @2993     
+      driver               cpu_driver_c             -     @6671     
+        rsp_port           uvm_analysis_port        -     @6766     
+        seq_item_port      uvm_seq_item_pull_port   -     @6718     
+      monitor              cpu_monitor_c            -     @5968     
+        mon_out            uvm_analysis_port        -     @6016     
+      sequencer            cpu_sequencer_c          -     @6046     
+        rsp_export         uvm_analysis_export      -     @6101     
+        seq_item_export    uvm_seq_item_pull_imp    -     @6641     
+        arbitration_queue  array                    0     -         
+        lock_queue         array                    0     -         
+        num_last_reqs      integral                 32    'd1       
+        num_last_rsps      integral                 32    'd1       
+      is_active            uvm_active_passive_enum  1     UVM_ACTIVE
+    sb                     cache_scoreboard_c       -     @3103     
+      sb_cpu0m             uvm_analysis_imp_cpu0m   -     @3170     
+      sb_cpu1m             uvm_analysis_imp_cpu1m   -     @3221     
+      sb_cpu2m             uvm_analysis_imp_cpu2m   -     @3270     
+      sb_cpu3m             uvm_analysis_imp_cpu3m   -     @3319     
+      sb_sbus              uvm_analysis_imp_sbus    -     @3368     
+    sbus_monitor           system_bus_monitor_c     -     @3023     
+      sbus_out             uvm_analysis_port        -     @3072     
+--------------------------------------------------------------------
+
+UVM_INFO ../uvm/system_bus_monitor_c.sv(36) @ 0: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] RUN Phase
+UVM_INFO ../uvm/cache_scoreboard_c.sv(66) @ 0: uvm_test_top.tb.sb [cache_scoreboard_c] RUN Phase
+UVM_INFO ../uvm/cpu_monitor_c.sv(34) @ 0: uvm_test_top.tb.cpu[3].monitor [cpu_monitor_c] RUN Phase
+UVM_INFO ../uvm/cpu_driver_c.sv(52) @ 0: uvm_test_top.tb.cpu[3].driver [cpu_driver_c] RUN Phase
+UVM_INFO ../uvm/cpu_monitor_c.sv(34) @ 0: uvm_test_top.tb.cpu[2].monitor [cpu_monitor_c] RUN Phase
+UVM_INFO ../uvm/cpu_driver_c.sv(52) @ 0: uvm_test_top.tb.cpu[2].driver [cpu_driver_c] RUN Phase
+UVM_INFO ../uvm/cpu_monitor_c.sv(34) @ 0: uvm_test_top.tb.cpu[1].monitor [cpu_monitor_c] RUN Phase
+UVM_INFO ../uvm/cpu_driver_c.sv(52) @ 0: uvm_test_top.tb.cpu[1].driver [cpu_driver_c] RUN Phase
+stop -create -name Randomize -randomize
+Created stop Randomize
+
+UVM_INFO ../uvm/cpu_monitor_c.sv(34) @ 0: uvm_test_top.tb.cpu[0].monitor [cpu_monitor_c] RUN Phase
+UVM_INFO ../uvm/cpu_driver_c.sv(52) @ 0: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] RUN Phase
+UVM_INFO ../uvm/cpu_seqs.sv(123) @ 0: uvm_test_top.tb.cpu[0].sequencer@@five_trans_seq [five_trans_seq] raise_objection
+UVM_INFO ../uvm/cpu_seqs.sv(110) @ 0: uvm_test_top.tb.cpu[0].sequencer@@five_trans_seq [five_trans_seq] executing 5 read transactions
+UVM_INFO ../uvm/cpu_driver_c.sv(73) @ 0: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Input Data to Send:
+-------------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                          
+-------------------------------------------------------------------------------------------------------
+req                            cpu_transaction_c  -     @7008                                          
+  data                         integral           32    'h5555aaaa                                     
+  address                      integral           32    'h25e2a7e8                                     
+  request_type                 request_t          1     READ_REQ                                       
+  access_cache_type            access_cache_t     1     ICACHE_ACC                                     
+  begin_time                   time               64    0                                              
+  depth                        int                32    'd2                                            
+  parent sequence (name)       string             14    five_trans_seq                                 
+  parent sequence (full name)  string             47    uvm_test_top.tb.cpu[0].sequencer.five_trans_seq
+  sequencer                    string             32    uvm_test_top.tb.cpu[0].sequencer               
+-------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(104) @ 125: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Start CPU read: addr=25e2a7e8 exp_data=5555aaaa
+UVM_INFO ../uvm/system_bus_monitor_c.sv(40) @ 155: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet creation triggered
+UVM_INFO ../uvm/system_bus_monitor_c.sv(80) @ 235: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Bus read or bus readX successful
+UVM_INFO ../uvm/system_bus_monitor_c.sv(99) @ 245: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet to be written
+UVM_INFO ../uvm/cache_scoreboard_c.sv(515) @ 265: uvm_test_top.tb.sb [cache_scoreboard_c] cpu_mon_packet from CPU0:
+--------------------------------------------------
+Name            Type              Size  Value     
+--------------------------------------------------
+packet          cpu_mon_packet_c  -     @6930     
+  dat           integral          32    'h5555aaaa
+  address       integral          32    'h25e2a7e8
+  num_cycles    integral          32    'h0       
+  illegal       integral          1     'h0       
+  request_type  request_t         1     READ_REQ  
+  addr_type     addr_t            32    ICACHE    
+--------------------------------------------------
+
+UVM_INFO ../uvm/cache_scoreboard_c.sv(293) @ 265: uvm_test_top.tb.sb [cache_scoreboard_c] CHECK_DATA CPU0
+UVM_INFO ../uvm/cache_scoreboard_c.sv(295) @ 265: uvm_test_top.tb.sb [cache_scoreboard_c] Data match!!! expected = 5555aaaa received = 5555aaaa
+UVM_INFO ../uvm/cache_scoreboard_c.sv(430) @ 265: uvm_test_top.tb.sb [cache_scoreboard_c] System bus activity matched for this request
+UVM_INFO ../uvm/cache_scoreboard_c.sv(431) @ 265: uvm_test_top.tb.sb [cache_scoreboard_c] Expected & Received SBUS Packet 
+-------------------------------------------------------------
+Name                         Type            Size  Value     
+-------------------------------------------------------------
+s_packet                     sbus_packet_c   -     @6925     
+  bus_req_type               bus_req_t       32    BUS_RD    
+  bus_req_proc_num           bus_req_proc_t  32    REQ_PROC0 
+  req_address                integral        32    'h25e2a7e8
+  bus_req_snoop              integral        4     'h0       
+  req_serviced_by            serv_by_t       32    SERV_L2   
+  rd_data                    integral        32    'h5555aaaa
+  wr_data_snoop              integral        32    'h0       
+  snoop_wr_req_flag          integral        1     'h0       
+  cp_in_cache                integral        1     'h0       
+  shared                     integral        1     'h0       
+  service_time               integral        32    'h0       
+  proc_evict_dirty_blk_addr  integral        32    'h0       
+  proc_evict_dirty_blk_data  integral        32    'h0       
+  proc_evict_dirty_blk_flag  integral        1     'h0       
+-------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(93) @ 285: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Ended Driving transaction
+UVM_INFO ../uvm/cpu_driver_c.sv(73) @ 285: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Input Data to Send:
+-------------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                          
+-------------------------------------------------------------------------------------------------------
+req                            cpu_transaction_c  -     @7065                                          
+  data                         integral           32    'haaaa5555                                     
+  address                      integral           32    'h2de71e65                                     
+  request_type                 request_t          1     READ_REQ                                       
+  access_cache_type            access_cache_t     1     ICACHE_ACC                                     
+  begin_time                   time               64    285                                            
+  depth                        int                32    'd2                                            
+  parent sequence (name)       string             14    five_trans_seq                                 
+  parent sequence (full name)  string             47    uvm_test_top.tb.cpu[0].sequencer.five_trans_seq
+  sequencer                    string             32    uvm_test_top.tb.cpu[0].sequencer               
+-------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(104) @ 375: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Start CPU read: addr=2de71e65 exp_data=aaaa5555
+UVM_INFO ../uvm/system_bus_monitor_c.sv(40) @ 405: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet creation triggered
+UVM_INFO ../uvm/system_bus_monitor_c.sv(80) @ 485: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Bus read or bus readX successful
+UVM_INFO ../uvm/system_bus_monitor_c.sv(99) @ 495: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet to be written
+UVM_INFO ../uvm/cache_scoreboard_c.sv(515) @ 515: uvm_test_top.tb.sb [cache_scoreboard_c] cpu_mon_packet from CPU0:
+--------------------------------------------------
+Name            Type              Size  Value     
+--------------------------------------------------
+packet          cpu_mon_packet_c  -     @7070     
+  dat           integral          32    'haaaa5555
+  address       integral          32    'h2de71e65
+  num_cycles    integral          32    'h0       
+  illegal       integral          1     'h0       
+  request_type  request_t         1     READ_REQ  
+  addr_type     addr_t            32    ICACHE    
+--------------------------------------------------
+
+UVM_INFO ../uvm/cache_scoreboard_c.sv(293) @ 515: uvm_test_top.tb.sb [cache_scoreboard_c] CHECK_DATA CPU0
+UVM_INFO ../uvm/cache_scoreboard_c.sv(295) @ 515: uvm_test_top.tb.sb [cache_scoreboard_c] Data match!!! expected = aaaa5555 received = aaaa5555
+UVM_INFO ../uvm/cache_scoreboard_c.sv(430) @ 515: uvm_test_top.tb.sb [cache_scoreboard_c] System bus activity matched for this request
+UVM_INFO ../uvm/cache_scoreboard_c.sv(431) @ 515: uvm_test_top.tb.sb [cache_scoreboard_c] Expected & Received SBUS Packet 
+-------------------------------------------------------------
+Name                         Type            Size  Value     
+-------------------------------------------------------------
+s_packet                     sbus_packet_c   -     @6932     
+  bus_req_type               bus_req_t       32    BUS_RD    
+  bus_req_proc_num           bus_req_proc_t  32    REQ_PROC0 
+  req_address                integral        32    'h2de71e64
+  bus_req_snoop              integral        4     'h0       
+  req_serviced_by            serv_by_t       32    SERV_L2   
+  rd_data                    integral        32    'haaaa5555
+  wr_data_snoop              integral        32    'h0       
+  snoop_wr_req_flag          integral        1     'h0       
+  cp_in_cache                integral        1     'h0       
+  shared                     integral        1     'h0       
+  service_time               integral        32    'h0       
+  proc_evict_dirty_blk_addr  integral        32    'h0       
+  proc_evict_dirty_blk_data  integral        32    'h0       
+  proc_evict_dirty_blk_flag  integral        1     'h0       
+-------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(93) @ 535: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Ended Driving transaction
+UVM_INFO ../uvm/cpu_driver_c.sv(73) @ 535: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Input Data to Send:
+-------------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                          
+-------------------------------------------------------------------------------------------------------
+req                            cpu_transaction_c  -     @6942                                          
+  data                         integral           32    'haaaa5555                                     
+  address                      integral           32    'h3cac67c6                                     
+  request_type                 request_t          1     READ_REQ                                       
+  access_cache_type            access_cache_t     1     ICACHE_ACC                                     
+  begin_time                   time               64    535                                            
+  depth                        int                32    'd2                                            
+  parent sequence (name)       string             14    five_trans_seq                                 
+  parent sequence (full name)  string             47    uvm_test_top.tb.cpu[0].sequencer.five_trans_seq
+  sequencer                    string             32    uvm_test_top.tb.cpu[0].sequencer               
+-------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(104) @ 705: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Start CPU read: addr=3cac67c6 exp_data=aaaa5555
+UVM_INFO ../uvm/system_bus_monitor_c.sv(40) @ 735: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet creation triggered
+UVM_INFO ../uvm/system_bus_monitor_c.sv(80) @ 815: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Bus read or bus readX successful
+UVM_INFO ../uvm/system_bus_monitor_c.sv(99) @ 825: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet to be written
+UVM_INFO ../uvm/cache_scoreboard_c.sv(515) @ 845: uvm_test_top.tb.sb [cache_scoreboard_c] cpu_mon_packet from CPU0:
+--------------------------------------------------
+Name            Type              Size  Value     
+--------------------------------------------------
+packet          cpu_mon_packet_c  -     @7077     
+  dat           integral          32    'haaaa5555
+  address       integral          32    'h3cac67c6
+  num_cycles    integral          32    'h0       
+  illegal       integral          1     'h0       
+  request_type  request_t         1     READ_REQ  
+  addr_type     addr_t            32    ICACHE    
+--------------------------------------------------
+
+UVM_INFO ../uvm/cache_scoreboard_c.sv(293) @ 845: uvm_test_top.tb.sb [cache_scoreboard_c] CHECK_DATA CPU0
+UVM_INFO ../uvm/cache_scoreboard_c.sv(295) @ 845: uvm_test_top.tb.sb [cache_scoreboard_c] Data match!!! expected = aaaa5555 received = aaaa5555
+UVM_INFO ../uvm/cache_scoreboard_c.sv(430) @ 845: uvm_test_top.tb.sb [cache_scoreboard_c] System bus activity matched for this request
+UVM_INFO ../uvm/cache_scoreboard_c.sv(431) @ 845: uvm_test_top.tb.sb [cache_scoreboard_c] Expected & Received SBUS Packet 
+-------------------------------------------------------------
+Name                         Type            Size  Value     
+-------------------------------------------------------------
+s_packet                     sbus_packet_c   -     @6878     
+  bus_req_type               bus_req_t       32    BUS_RD    
+  bus_req_proc_num           bus_req_proc_t  32    REQ_PROC0 
+  req_address                integral        32    'h3cac67c4
+  bus_req_snoop              integral        4     'h0       
+  req_serviced_by            serv_by_t       32    SERV_L2   
+  rd_data                    integral        32    'haaaa5555
+  wr_data_snoop              integral        32    'h0       
+  snoop_wr_req_flag          integral        1     'h0       
+  cp_in_cache                integral        1     'h0       
+  shared                     integral        1     'h0       
+  service_time               integral        32    'h0       
+  proc_evict_dirty_blk_addr  integral        32    'h0       
+  proc_evict_dirty_blk_data  integral        32    'h0       
+  proc_evict_dirty_blk_flag  integral        1     'h0       
+-------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(93) @ 865: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Ended Driving transaction
+UVM_INFO ../uvm/cpu_driver_c.sv(73) @ 865: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Input Data to Send:
+-------------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                          
+-------------------------------------------------------------------------------------------------------
+req                            cpu_transaction_c  -     @6858                                          
+  data                         integral           32    'h5555aaaa                                     
+  address                      integral           32    'h22f1b56f                                     
+  request_type                 request_t          1     READ_REQ                                       
+  access_cache_type            access_cache_t     1     ICACHE_ACC                                     
+  begin_time                   time               64    865                                            
+  depth                        int                32    'd2                                            
+  parent sequence (name)       string             14    five_trans_seq                                 
+  parent sequence (full name)  string             47    uvm_test_top.tb.cpu[0].sequencer.five_trans_seq
+  sequencer                    string             32    uvm_test_top.tb.cpu[0].sequencer               
+-------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(104) @ 925: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Start CPU read: addr=22f1b56f exp_data=5555aaaa
+UVM_INFO ../uvm/system_bus_monitor_c.sv(40) @ 955: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet creation triggered
+UVM_INFO ../uvm/system_bus_monitor_c.sv(80) @ 1035: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Bus read or bus readX successful
+UVM_INFO ../uvm/system_bus_monitor_c.sv(99) @ 1045: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet to be written
+UVM_INFO ../uvm/cache_scoreboard_c.sv(515) @ 1065: uvm_test_top.tb.sb [cache_scoreboard_c] cpu_mon_packet from CPU0:
+--------------------------------------------------
+Name            Type              Size  Value     
+--------------------------------------------------
+packet          cpu_mon_packet_c  -     @6859     
+  dat           integral          32    'h5555aaaa
+  address       integral          32    'h22f1b56f
+  num_cycles    integral          32    'h0       
+  illegal       integral          1     'h0       
+  request_type  request_t         1     READ_REQ  
+  addr_type     addr_t            32    ICACHE    
+--------------------------------------------------
+
+UVM_INFO ../uvm/cache_scoreboard_c.sv(293) @ 1065: uvm_test_top.tb.sb [cache_scoreboard_c] CHECK_DATA CPU0
+UVM_INFO ../uvm/cache_scoreboard_c.sv(295) @ 1065: uvm_test_top.tb.sb [cache_scoreboard_c] Data match!!! expected = 5555aaaa received = 5555aaaa
+UVM_INFO ../uvm/cache_scoreboard_c.sv(430) @ 1065: uvm_test_top.tb.sb [cache_scoreboard_c] System bus activity matched for this request
+UVM_INFO ../uvm/cache_scoreboard_c.sv(431) @ 1065: uvm_test_top.tb.sb [cache_scoreboard_c] Expected & Received SBUS Packet 
+-------------------------------------------------------------
+Name                         Type            Size  Value     
+-------------------------------------------------------------
+s_packet                     sbus_packet_c   -     @6844     
+  bus_req_type               bus_req_t       32    BUS_RD    
+  bus_req_proc_num           bus_req_proc_t  32    REQ_PROC0 
+  req_address                integral        32    'h22f1b56c
+  bus_req_snoop              integral        4     'h0       
+  req_serviced_by            serv_by_t       32    SERV_L2   
+  rd_data                    integral        32    'h5555aaaa
+  wr_data_snoop              integral        32    'h0       
+  snoop_wr_req_flag          integral        1     'h0       
+  cp_in_cache                integral        1     'h0       
+  shared                     integral        1     'h0       
+  service_time               integral        32    'h0       
+  proc_evict_dirty_blk_addr  integral        32    'h0       
+  proc_evict_dirty_blk_data  integral        32    'h0       
+  proc_evict_dirty_blk_flag  integral        1     'h0       
+-------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(93) @ 1085: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Ended Driving transaction
+UVM_INFO ../uvm/cpu_driver_c.sv(73) @ 1085: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Input Data to Send:
+-------------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                          
+-------------------------------------------------------------------------------------------------------
+req                            cpu_transaction_c  -     @7002                                          
+  data                         integral           32    'haaaa5555                                     
+  address                      integral           32    'h36c7c0a6                                     
+  request_type                 request_t          1     READ_REQ                                       
+  access_cache_type            access_cache_t     1     ICACHE_ACC                                     
+  begin_time                   time               64    1085                                           
+  depth                        int                32    'd2                                            
+  parent sequence (name)       string             14    five_trans_seq                                 
+  parent sequence (full name)  string             47    uvm_test_top.tb.cpu[0].sequencer.five_trans_seq
+  sequencer                    string             32    uvm_test_top.tb.cpu[0].sequencer               
+-------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(104) @ 1245: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Start CPU read: addr=36c7c0a6 exp_data=aaaa5555
+UVM_INFO ../uvm/system_bus_monitor_c.sv(40) @ 1275: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet creation triggered
+UVM_INFO ../uvm/system_bus_monitor_c.sv(80) @ 1355: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Bus read or bus readX successful
+UVM_INFO ../uvm/system_bus_monitor_c.sv(99) @ 1365: uvm_test_top.tb.sbus_monitor [system_bus_monitor_c] Packet to be written
+UVM_INFO ../uvm/cache_scoreboard_c.sv(515) @ 1385: uvm_test_top.tb.sb [cache_scoreboard_c] cpu_mon_packet from CPU0:
+--------------------------------------------------
+Name            Type              Size  Value     
+--------------------------------------------------
+packet          cpu_mon_packet_c  -     @6931     
+  dat           integral          32    'haaaa5555
+  address       integral          32    'h36c7c0a6
+  num_cycles    integral          32    'h0       
+  illegal       integral          1     'h0       
+  request_type  request_t         1     READ_REQ  
+  addr_type     addr_t            32    ICACHE    
+--------------------------------------------------
+
+UVM_INFO ../uvm/cache_scoreboard_c.sv(293) @ 1385: uvm_test_top.tb.sb [cache_scoreboard_c] CHECK_DATA CPU0
+UVM_INFO ../uvm/cache_scoreboard_c.sv(295) @ 1385: uvm_test_top.tb.sb [cache_scoreboard_c] Data match!!! expected = aaaa5555 received = aaaa5555
+UVM_INFO ../uvm/cache_scoreboard_c.sv(430) @ 1385: uvm_test_top.tb.sb [cache_scoreboard_c] System bus activity matched for this request
+UVM_INFO ../uvm/cache_scoreboard_c.sv(431) @ 1385: uvm_test_top.tb.sb [cache_scoreboard_c] Expected & Received SBUS Packet 
+-------------------------------------------------------------
+Name                         Type            Size  Value     
+-------------------------------------------------------------
+s_packet                     sbus_packet_c   -     @6923     
+  bus_req_type               bus_req_t       32    BUS_RD    
+  bus_req_proc_num           bus_req_proc_t  32    REQ_PROC0 
+  req_address                integral        32    'h36c7c0a4
+  bus_req_snoop              integral        4     'h0       
+  req_serviced_by            serv_by_t       32    SERV_L2   
+  rd_data                    integral        32    'haaaa5555
+  wr_data_snoop              integral        32    'h0       
+  snoop_wr_req_flag          integral        1     'h0       
+  cp_in_cache                integral        1     'h0       
+  shared                     integral        1     'h0       
+  service_time               integral        32    'h0       
+  proc_evict_dirty_blk_addr  integral        32    'h0       
+  proc_evict_dirty_blk_data  integral        32    'h0       
+  proc_evict_dirty_blk_flag  integral        1     'h0       
+-------------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_driver_c.sv(93) @ 1405: uvm_test_top.tb.cpu[0].driver [cpu_driver_c] Ended Driving transaction
+UVM_INFO ../uvm/cpu_seqs.sv(130) @ 1405: uvm_test_top.tb.cpu[0].sequencer@@five_trans_seq [five_trans_seq] drop_objection
+UVM_INFO /opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 1415: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+---Test Summary---
+
+---Final Test Status---
+
+Test PASS
+ ____   _    ____ ____
+|  _ \ / \  / ___/ ___|
+| |_) / _ \ \___ \___ \
+|  __/ ___ \ ___) |__) |
+|_| /_/   \_\____/____/
+
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   72
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[TEST_DONE]     1
+[TOP]     1
+[UVMTOP]     1
+[cache_scoreboard_c]    26
+[cpu_driver_c]    19
+[cpu_monitor_c]     4
+[five_trans_seq]     3
+[system_bus_monitor_c]    16
+Simulation complete via $finish(1) at time 1415 NS + 45
+/opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+xcelium> ^C
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top(top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_790d5791_3e620c3c.ucm
+  data               :  ./cov_work/scope/test/icc_790d5791_3e620c3c.ucd
+TOOL:	xrun	22.03-s012: Exiting on Mar 16, 2026 at 15:57:24 CDT  (total: 00:31:16)

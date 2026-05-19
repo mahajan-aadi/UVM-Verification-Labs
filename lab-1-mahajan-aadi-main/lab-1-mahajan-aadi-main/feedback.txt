@@ -1,0 +1,18 @@
+Student: Mahajan, Aadi
+GitHub: mahajan-aadi
+Total: 95
+
++-----------------------------------------------------------------+-------+-----------------------------------------------------------------------------+
+| TODO                                                            | Marks | Comment                                                                     |
++-----------------------------------------------------------------+-------+-----------------------------------------------------------------------------+
+| TODO 1.0: Write two tests for two read operations               | 20/20 |                                                                             |
+| TODO 1.1: Screenshots: Read from both the addresses after reset | 10/10 |                                                                             |
+| TODO 2.0: Fix the assertion failure                             | 15/20 | expected assign pslverr = psel && penable && pready (any order), using '&&' |
+| TODO 2.1: Screenshots: Fix the assertion failure                | 10/10 |                                                                             |
+| TODO 3.0: Testcase to do write but also cover the coverpoint    | 20/20 |                                                                             |
+| TODO 3.1: Screenshots: writes but also cover the coverpoint     | 10/10 |                                                                             |
+| TODO 4: clean database, sim working                             | 10/10 |                                                                             |
++-----------------------------------------------------------------+-------+-----------------------------------------------------------------------------+
+
+Global comments:
+(none)

@@ -1,0 +1,51 @@
+1. Justification for 0% Coverage Bins
+The low overall coverage is expected because the read_miss_icache test exercises a very specific, narrow path of the cache coherency protocol.
+
+Idle Processors (cpu[1], cpu[2], cpu[3] at 0%): The base test stimulus only drives traffic through CPU 0. The monitors for CPUs 1, 2, and 3 never sample any requests, leaving their bins and cross-coverage intersections entirely empty.
+
+Write/Invalidate Transaction Types: Because this test strictly performs instruction cache reads, coverpoint bins for write requests, bus_rdx (Read-Exclusive), and invalidations remain at 0%.
+
+DATA Corner Cases (0%): The DATA coverpoints were configured to capture a range of values. The specific instructions returned from memory during this test did not trigger extreme corner-case data bins (like all 0s or all Fs).
+
+2. Justification for Low Cross-Coverage Percentages (e.g., 1.25% to 5%)
+Several cross-coverage items report mathematically low percentages (such as 1.25%). This is due to the state-space expansion of the cross-coverage matrix:
+
+We configured auto_bin_max = 20 for Address and Data coverpoints.
+
+Crossing REQUEST_PROCESSOR (4 processors) with REQUEST_ADDRESS (20 bins) creates a matrix of 80 possible combinations.
+
+Since read_miss_icache only tests CPU 0 accessing a limited address range, it hits exactly 1 out of these 80 bins. (1 / 80 = 1.25%).
+
+Similarly, crossing the 4 processors with SERVICED_BY (5 sources: 4 snoops + 1 L2) yields 20 bins. Hitting just the CPU 0 + L2 bin yields exactly 5% coverage (1/20).
+
+3. Overview of the Coverage Model and Additions
+For this lab, we utilized a transaction-level coverage model to efficiently measure the test suite without bogging down the simulator with cycle-by-cycle overhead. Across the CPU and System Bus monitors, we added the following:
+
+2 Covergroups: cover_cpu_packet and cover_sbus_packet (one per interface).
+
+10 Coverpoints: 3 in the CPU monitor (e.g., ADDRESS, DATA, REQUEST) and 7 in the System Bus monitor ( CP_IN_CACHE, READ_DATA, REQUEST_ADDRESS, REQUEST_PROCESSOR, REQUEST_TYPE, REQ_SERVICED_BY, SHARED.).
+
+7 Cross-Coverpoints: 2 in the CPU monitor and 5 in the System Bus monitor (X_PROC__ADDRESS, X_PROC__DATA, X_PROC__REQ_TYPE, X_PROC__SERVICED_BY, X_REQ_TYPE__SERVICED_BY).
+
+4. Mapping Coverpoints to Assertions
+The transaction coverpoints inherently prove that the SystemVerilog Assertions (SVAs) created for the interfaces were actively evaluated with valid stimulus:
+
+CPU Interface Assertions:
+
+Assertion 1 (cpu_rd and cpu_wr mutual exclusion): Covered by the REQUEST coverpoint. Capturing discrete READ_REQ packets proves the read/write pins actively toggled and were evaluated for mutual exclusion.
+
+Assertion 2 & 3 (Data bus validity and rden coordination): Covered by the DATA and REQUEST coverpoints. Sampling the read data payload proves the read enable and data valid signals coordinated correctly, and capturing hex values mathematically proves the data bus assertion evaluated known states.
+
+Assertion 4 (cpu_rd implies cpu_rden): Covered by the REQUEST coverpoint. The creation of a read packet is triggered by cpu_rd, proving the assertion checking the subsequent cpu_rden signal was forced to trigger.
+
+Assertion 5 (Address bus X/Z check): Covered by the ADDRESS coverpoint. Capturing valid addresses proves the address validation SVA was exercised.
+
+System Bus Interface Assertions:
+
+Assertion 1 & 4 (lv2_wr/done rules and bus_rd/rdx mutual exclusion): Covered by the REQUEST_TYPE coverpoint. Capturing exact transaction types proves the signals driving these read/write mutual exclusion checks were toggled.
+
+Assertion 2 (One-hot processor grants): Covered by the REQUEST_PROCESSOR coverpoint. By capturing which of the 4 cores originated the transaction, we prove the grant-checking assertion evaluated different active one-hot states.
+
+Assertion 3 (Data bus X/Z check): Covered by the READ_DATA coverpoint. Sampling the returned data proves the system bus data assertion was actively checking real traffic.
+
+Assertion 5 (lv2_rd and lv2_wr mutual exclusion): Covered by the REQ_SERVICED_BY coverpoint. Specifically, capturing the SERV_L2 bin proves the L2 cache was accessed, forcing the mutual exclusion assertion for L2 reads/writes to evaluate.

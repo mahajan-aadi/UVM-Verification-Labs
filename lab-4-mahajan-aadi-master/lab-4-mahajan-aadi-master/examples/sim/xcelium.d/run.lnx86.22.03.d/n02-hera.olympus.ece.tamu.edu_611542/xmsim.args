@@ -1,0 +1,28 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++gui
+-INPUT
+/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/xrun.tcl
+-COVOVERWRITE
+-gui
+-MESSAGES
++EMGRLOG
+xrun.log
+-XLSTIME
+1771112346
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx86.22.03.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx86.22.03.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx86.22.03.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun	22.03-s012"
+-XLNAME
+./xcelium.d/run.lnx86.22.03.d/n02-hera.olympus.ece.tamu.edu_611542

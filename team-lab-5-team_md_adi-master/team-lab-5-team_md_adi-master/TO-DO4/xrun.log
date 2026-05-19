@@ -1,0 +1,165 @@
+xrun: 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun	22.03-s012: Started on Mar 02, 2026 at 15:09:07 CST
+xrun
+	-f run_mc.f
+		+access+rwc
+		-timescale 1ns/1ns
+		-coverage A
+		-covoverwrite
+		-covfile ./cov_conf.ccf
+		-input ../uvm/waves.tcl
+		+UVM_VERBOSITY=UVM_LOW
+		-uvmhome /opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv
+		-f file_list.f
+			-incdir ../uvm
+			-incdir ../test
+			../design/lv2/def_lv2.sv
+			../design/common/addr_segregator_proc.svp
+			../design/lv2/lru_block_lv2.svp
+			../design/common/blk_hit_proc_md.svp
+			../design/common/access_blk_proc_md.svp
+			../design/common/free_blk_md.svp
+			../design/common/blk_to_be_accessed_md.svp
+			../design/lv2/addr_segregator_proc_lv2.svp
+			../design/lv2/main_func_lv2.svp
+			../design/lv2/cache_block_lv2.svp
+			../design/lv2/cache_controller_lv2.svp
+			../design/lv2/cache_wrapper_lv2.sv
+			../design/lv1/def_lv1.sv
+			../design/lv1/access_blk_snoop_md.svp
+			../design/lv1/addr_segregator_snoop.svp
+			../design/lv1/blk_hit_snoop_md.svp
+			../design/lv1/blk_to_be_accessed_snoop_md.svp
+			../design/lv1/lru_block_lv1.svp
+			../design/lv1/mesi_fsm_lv1.svp
+			../design/lv1/main_func_lv1_il.svp
+			../design/lv1/main_func_lv1_dl.svp
+			../design/lv1/cache_controller_lv1_il.svp
+			../design/lv1/cache_controller_lv1_dl.svp
+			../design/lv1/cache_block_lv1_il.svp
+			../design/lv1/cache_block_lv1_dl.svp
+			../design/lv1/cache_wrapper_lv1_il.svp
+			../design/lv1/cache_wrapper_lv1_dl.svp
+			../design/lv1/cache_lv1_unicore.sv
+			../design/lv1/cache_lv1_multicore.sv
+			../design/cache_top.sv
+			../gold/memory.sv
+			../gold/lrs_arbiter.sv
+			../uvm/cpu_lv1_interface.sv
+			../uvm/system_bus_interface.sv
+			../uvm/cpu_apb_interface.sv
+			../uvm/lv2_apb_interface.sv
+			../uvm/top.sv
+	-define TEST1
+	+gui
+
+   User defined plus("+") options:
+	+UVM_VERBOSITY=UVM_LOW
+
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/coe/cadence/XCELIUM/tools/xcelium/files/xmsimrc
+xcelium> source /opt/coe/cadence/XCELIUM/tools/methodology/UVM/CDNS-1.1d/sv/files/tcl/uvm_sim.tcl
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create top -depth all -tasks -functions -all -database waves -waveform
+xmsim: *W,PRWFD: Only the signals/variables having immediate scope 'top' will be added to the waveform viewer.
+xmsim: *W,PRFRTNEV: (-FUNCTION) Database must be opened in -EVENT mode to capture calling scope data.
+xmsim: *W,PRLDYN: The design contains dynamic objects. The "-all" option excludes dynamic objects to improve performance. To enable probing of dynamic objects the "-all -dynamic" options should be added to the probe command.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+Created probe 1
+xcelium> 
+xcelium> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (22.03-s012)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO ../uvm/top.sv(313) @ 0: reporter [TOP] LAB5 : Starting UVM test
+UVM_INFO ../uvm/cpu_transaction_c.sv(77) @ 0: reporter@@cpu_transaction_c [cpu_transaction_c] LAB5 : new object of class cpu_transaction_c is created
+stop -create -name Randomize -randomize
+Created stop Randomize
+
+UVM_INFO ../uvm/top.sv(323) @ 0: reporter [TOP] LAB5 : trans1 generated successfully
+UVM_INFO ../uvm/top.sv(325) @ 0: reporter [TOP] LAB5 : trans1 (default view)
+--------------------------------------------------------
+Name                 Type               Size  Value     
+--------------------------------------------------------
+trans1               cpu_transaction_c  -     @2644     
+  request_type       request_t          1     WRITE_REQ 
+  data               integral           32    'hf2be98d1
+  address            integral           32    'h5d7691e9
+  access_cache_type  access_cache_t     1     DCACHE_ACC
+--------------------------------------------------------
+
+UVM_INFO ../uvm/cpu_transaction_c.sv(77) @ 0: reporter@@cpu_transaction_c [cpu_transaction_c] LAB5 : new object of class cpu_transaction_c is created
+UVM_INFO ../uvm/top.sv(334) @ 0: reporter [TOP] LAB5 : trans2 generated successfully
+UVM_INFO ../uvm/top.sv(338) @ 0: reporter [TOP] LAB5 : trans2 (tree view) 
+trans2: (cpu_transaction_c@2697) {
+  request_type: WRITE_REQ 
+  data: 'hca61c994 
+  address: 'h5b74b27f 
+  access_cache_type: DCACHE_ACC 
+}
+
+UVM_INFO ../uvm/cpu_transaction_c.sv(77) @ 0: reporter@@cpu_transaction_c [cpu_transaction_c] LAB5 : new object of class cpu_transaction_c is created
+UVM_INFO ../uvm/top.sv(348) @ 0: reporter [TOP] LAB5 : trans3 generated successfully
+UVM_INFO @ 0: reporter [MISCMP] Miscompare for trans3.data: lhs = 'ha22936a9 : rhs = 'hf2be98d1
+UVM_INFO @ 0: reporter [MISCMP] 2 Miscompare(s) (1 shown) for object trans1@2644 vs. trans3@2719
+UVM_INFO ../uvm/top.sv(354) @ 0: reporter [TOP] LAB5 : Trans1 and Trans3 are not equivalent
+xmsim: *N,INFSEV (../uvm/top.sv,443): (time 0 FS).
+top.cpu_write
+LAB5 : at time                    0 start CPU write to addr 5d7691e9 data is f2be98d1 
+xmsim: *N,INFSEV (../uvm/top.sv,443): (time 145 NS).
+top.cpu_write
+LAB5 : at time                  145 start CPU write to addr 5b74b27f data is ca61c994 
+xmsim: *N,INFSEV (../uvm/top.sv,443): (time 295 NS).
+top.cpu_write
+LAB5 : at time                  295 start CPU write to addr 8adb8e32 data is a22936a9 
+UVM_INFO ../uvm/top.sv(379) @ 445: reporter [TOP] LAB5 : DONE
+Simulation complete via $finish(1) at time 445 NS + 1
+../uvm/top.sv:380         $finish();
+xcelium> probe -create -shm top.trans1 top.cpu_transaction_c::type_name top.trans2 top.trans3 -depth 2 -all
+Created probe 2
+xcelium> ^C
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top(top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_7a1bc5c5_672f99fe.ucm
+  data               :  ./cov_work/scope/test/icc_7a1bc5c5_672f99fe.ucd
+TOOL:	xrun	22.03-s012: Exiting on Mar 02, 2026 at 15:48:27 CST  (total: 00:39:20)

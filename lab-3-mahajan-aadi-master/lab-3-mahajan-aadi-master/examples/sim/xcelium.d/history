@@ -1,0 +1,17 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(06Feb2026:00:57:59):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui )
+s2::(06Feb2026:01:13:36):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui "-s " )
+s3::(06Feb2026:01:19:16):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui -s )
+s4::(06Feb2026:01:24:22):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui -s )
+s5::(06Feb2026:01:29:00):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui -s )
+s6::(06Feb2026:01:30:55):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui -s )
+s7::(06Feb2026:01:39:57):( xrun -f xrun.f -define TEST1 -define TEST3 -define TEST2 +gui -s )
+s8::(06Feb2026:01:40:21):( xrun -f xrun.f -define TEST3 -define TEST2 -define TEST1 +gui -s )
+s9::(06Feb2026:01:40:52):( xrun -f xrun.f -define TEST2 -define TEST2 -define TEST2 +gui -s )
+s10::(06Feb2026:01:41:47):( xrun -f xrun.f -define TEST2 +gui -s )
+s11::(06Feb2026:01:43:14):( xrun -f xrun.f -define TEST2 +gui -s )
+s12::(06Feb2026:01:44:10):( xrun -f xrun.f -define TEST2 -define TEST3 +gui -s )
+s13::(06Feb2026:01:45:05):( xrun -f xrun.f -define TEST1 -define TEST2 -define TEST3 +gui -s )

@@ -1,0 +1,93 @@
+xrun: 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun	22.03-s012: Started on Jan 14, 2026 at 22:45:46 CST
+xrun
+	-f xrun.f
+		-incdir /home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl
+		-define ABVIP_SIM
+		/home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl/apb_master.v
+		/home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/top.v
+		-input /home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/xrun.tcl
+		-sv
+		-top top
+		-access rwc
+		-assert
+		-coverage A
+		-covoverwrite
+		-covfile ./cov_conf.ccf
+file: /home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl/apb_master.v
+	module worklib.apb_master:v
+		errors: 0, warnings: 0
+file: /home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/top.v
+	module worklib.top:v
+		errors: 0, warnings: 0
+xmvlog: *W,SPDUSD: Include directory /home/grads/a/aadahajan/lab-0-mahajan-aadi/lab1-4/examples/sim/rtl given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		top
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+	Extracting FSMs for coverage:
+		worklib.apb_master
+			FSM extracted for state register state
+		worklib.top
+	Total FSMs extracted = 1
+	Building instance overlay tables: ....................
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+ Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.apb_master:v <0x69e67ba7>
+			streams:  25, words: 30074
+		worklib.top:v <0x3854ce95>
+			streams:  10, words: 12156
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		              Instances  Unique
+		Modules:              2       2
+		Registers:           25      25
+		Scalar wires:        12       -
+		Vectored wires:       5       -
+		Named events:         2       2
+		Always blocks:       12      12
+		Initial blocks:       5       5
+		Cont. assignments:    3       5
+		Pseudo assignments:   6       6
+		Assertions:           2       2
+	Writing initial simulation snapshot: worklib.top:v
+Loading snapshot worklib.top:v .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /opt/coe/cadence/XCELIUM/tools/xcelium/files/xmsimrc
+xcelium> #database -open tr_db -into tr_db -event -default
+xcelium> #probe -create -shm top -all -depth all
+xcelium> database -open waves -into waves.shm -event -default
+Created default SHM database waves
+xcelium> probe -create top -all -memories -depth all -tasks -functions -all -database waves -waveform
+Created probe 1
+xcelium> run 500 ns
+Ran until 500 NS + 0
+xcelium> assertion -summary
+  Disabled Finish Failed   Assertion Name 
+         1      1      0   top.apbMaster.assert_rdata_check_not_sys_ready
+         1      0      0   top.apbMaster.assert_rdata_check_sys_ready
+  Total Assertions = 2,  Failing Assertions = 0,  Unchecked Assertions = 1
+  Assertion summary at time 500 NS + 0
+xcelium> #exit
+xcelium> exirt
+xmsim: *E,TCLERR: invalid command name "exirt".
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top(top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_2eb2970a_532b1011.ucm
+  data               :  ./cov_work/scope/test/icc_2eb2970a_532b1011.ucd
+TOOL:	xrun	22.03-s012: Exiting on Jan 14, 2026 at 22:45:53 CST  (total: 00:00:07)

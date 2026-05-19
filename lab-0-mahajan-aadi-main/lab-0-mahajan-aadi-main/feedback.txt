@@ -1,0 +1,18 @@
+Student: Mahajan, Aadi
+GitHub: mahajan-aadi
+Total: 100
+
++---------------------------------------------------------------------------+-------+---------+
+| TODO                                                                      | Marks | Comment |
++---------------------------------------------------------------------------+-------+---------+
+| TODO1: Screenshot 1 – APB Master Waveforms (Top + apbMaster)              | 15/15 |         |
+| TODO2: Screenshot 2 – Coverage Summary View (IMC)                         | 15/15 |         |
+| TODO3: Screenshot 3 – APB FSM Transition Coverage                         | 15/15 |         |
+| TODO4: Screenshot 4 – Project-Level Waveforms (inst_addr_segregator_proc) | 15/15 |         |
+| TODO5: Screenshot 5 – Project Coverage Summary (IMC)                      | 15/15 |         |
+| TODO6: Screenshot 6 – Toggle Coverage Detail View                         | 15/15 |         |
+| TODO7: Naming + folder structure + completeness                           | 10/10 |         |
++---------------------------------------------------------------------------+-------+---------+
+
+Global comments:
+(none)

@@ -1,0 +1,16 @@
+Student: Mahajan, Aadi, Mahi, Md Imtiaz Hossain
+GitHub: team_md_adi
+Total: 100
+
++--------+-------+---------+
+| TODO   | Marks | Comment |
++--------+-------+---------+
+| TODO 1 | 10/10 |         |
+| TODO 2 | 15/15 |         |
+| TODO 3 | 35/35 |         |
+| TODO 4 | 30/30 |         |
+| TODO 5 | 10/10 |         |
++--------+-------+---------+
+
+Global comments:
+(none)

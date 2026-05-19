@@ -1,0 +1,460 @@
+<HTML>
+<HEAD>
+<link type="text/css" rel="stylesheet" href="../../imc.css"></link>
+<script type="text/javascript" src="../../sortable.js"></script>
+<TITLE>IMC Report: cov_work/report_cov_apb</TITLE></HEAD>
+<BODY>
+<A NAME="_topcov"></A>
+<P class="summary_title">Coverage   Summary Report, Instance-Based</P>
+
+<P class="fs"><A STYLE="float: left" class="namet" HREF="../../index.html">Top Level Summary</A><A STYLE="float: right" class="namet" HREF="../../legend.html">Legend and Help</A></P>
+<BR>
+<TABLE class="detail_header"><TR class="detail"><TD>
+
+<B>Instance name: </B>top<BR>
+
+<B>Type name: </B>top<BR>
+
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR>
+
+</TD></TR></TABLE>
+
+<BR>
+<P class="subtitle">Coverage Summary Report, Instance-Based</P>
+<TABLE class="sortable sml summary_table" id="totalTable">
+
+
+<TR><TH class="wht">Block</TH>
+<TH class="wht">Expression</TH>
+<TH class="wht">Toggle</TH>
+<TH class="wht">Statement</TH>
+<TH class="wht">Fsm</TH>
+<TH class="wht">Fsm Covered</TH>
+<TH class="wht">Assertion</TH>
+<TH class="wht">CoverGroup</TH>
+<TH class="wht">CoverGroup Covered</TH>
+<TH class="wht">name</TH>
+
+</TR>
+
+<TR><TD class="range80to84"><A HREF="#_Blockcov">83.15%&nbsp;(74/89)</A></TD>
+<TD class="range75to79"><A HREF="#_Expressioncov">77.78%&nbsp;(7/9)</A></TD>
+<TD class="range80to84"><A HREF="#_Togglecov">81.07%&nbsp;(137/169)</A></TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="namecell">top</TD>
+
+</TR>
+
+
+</TABLE>
+<A NAME="_Blockcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Block Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR><B>Number of covered blocks: </B>74 of 89<BR>
+<B>Number of uncovered blocks: </B>15 of 89<BR>
+<B>Number of excluded blocks: </B>0<BR>
+<B>Number of unreachable blocks: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Count  Block Line  Kind                 Origin Source Code                    
+------------------------------------------------------------------------------
+1      1     163   code block           161    sys_ready_i &lt;= sys_ready_task; 
+1      2     168   code block           168    #20  sys_ready_i &lt;= 1'b0;   
+1      3     170   code block           170    #40;                           
+0      4     178   code block           176    sys_ready_i &lt;= sys_ready_task; 
+0      5     183   code block           183    #20  sys_ready_i &lt;= 1'b0;   
+0      6     185   code block           185    #20;                           
+1      7     195   code block           193    sys_ready_i &lt;= sys_ready_task; 
+1      8     200   code block           200    #20  sys_ready_i &lt;= 1'b0;   
+1      9     203   code block           203    #5;                            
+0      10    217   code block           215    sys_ready_i &lt;= sys_ready_task; 
+0      11    222   code block           222    #20  sys_ready_i &lt;= 1'b0;   
+0      12    223   code block           223    @(posedge pready);             
+0      13    224   code block           224    #40;                           
+1      14    236   code block           234    sys_ready_i &lt;= sys_ready_task; 
+1      15    241   code block           241    #20  sys_ready_i &lt;= 1'b0;   
+1      16    243   code block           243    @(posedge pready);             
+1      17    244   code block           244    #20;                           
+1      18    261   code block           258    timeout = 1'b0;                
+1      19    268   code block           268    for (i = 0; i &lt; READ_WRITE_TIMEOUT; i = i + 1) begin 
+1      20    269   code block           269    @(posedge pclk);               
+1      21    270   true part of         270    if(pready) begin               
+1      22    270   implicit else        270    if(pready) begin               
+1      23    276   code block           276    if (!got) begin                
+0      24    276   true part of         276    if (!got) begin                
+1      25    279   false part of        276    else begin                     
+1      26    281   true part of         281    if (!write_read) begin         
+0      27    282   true part of         282    if (prdata !== sys_data_i) begin 
+1      28    282   implicit else        282    if (prdata !== sys_data_i) begin 
+1      29    281   implicit else        281    if (!write_read) begin         
+1      30    318   code block           318    sys_ready_i = 1'b0;            
+1      31    321   code block           321    @(posedge pclk);               
+1      32    337   code block           335    timeout = 1'b0;                
+1      33    345   code block           345    #40 sys_ready_i &lt;= 1'b0;    
+1      34    347   code block           347    fork                           
+1      35    349   code block           349    begin                          
+1      36    350   code block           350    @(posedge pready);             
+0      37    352   code block           352    @(posedge pclk);               
+0      38    354   true part of         353    sys_ready_i &lt;= 1'b0;        
+0      39    353   implicit else        353    if (write_read == 1'b0)        
+1      40    357   code block           357    begin                          
+1      41    359   code block           359    repeat (READ_WRITE_TIMEOUT) begin 
+1      42    360   code block           360    @(posedge pclk);               
+1      43    361   true part of         361    if (pready) begin              
+1      44    361   implicit else        361    if (pready) begin              
+1      45    367   code block           367    if (got) begin                 
+1      46    367   true part of         367    if (got) begin                 
+1      47    369   true part of         369    if (psel && penable && !pwrite && pready) begin 
+0      48    371   true part of         370    $error("ERROR! Data Read is not same as expected data"); 
+1      49    370   implicit else        370    if (prdata !== sys_data_i)     
+1      50    369   implicit else        369    if (psel && penable && !pwrite && pready) begin 
+0      51    375   false part of        367    else begin                     
+1      52    381   code block           347    disable fork;                  
+1      53    387   code block           387    if (write_read) begin          
+1      54    387   true part of         387    if (write_read) begin          
+1      55    389   code block           389    #5;                            
+1      56    391   code block           391    #5;                            
+1      57    394   false part of        387    @(posedge pclk);               
+1      58    412   code block           412    initial begin                  
+1      59    415   code block           414    #5 pclk = ~pclk;               
+1      60    419   code block           419    initial begin                  
+1      61    420   code block           420    forever begin                  
+1      62    421   code block           421    @(posedge pclk);               
+1      63    422   true part of         422    if(pready) begin               
+1      64    423   true part of         423    if(psel && penable && !pwrite) begin 
+0      65    425   true part of         425    if(!(prdata == sys_data_i)) begin 
+1      66    425   implicit else        425    if(!(prdata == sys_data_i)) begin 
+1      67    423   implicit else        423    if(psel && penable && !pwrite) begin 
+1      68    422   implicit else        422    if(pready) begin               
+1      69    433   code block           433    initial begin                  
+1      70    439   code block           437    presetn     = 1'b0;            
+1      71    445   code block           445    #15;                           
+1      72    458   code block           458    master_slave_write_miss(1'b1, 32'h9abcdef0, 32'h87654321, 1'b1); 
+1      73    462   code block           462    master_slave_read_hit(1'b1, 32'h87654321, 32'h9ABCDEF0, 1'b0); 
+1      74    463   code block           463    master_slave_read_hit(1'b1, 32'h9ABCDEF0, 32'h87654321, 1'b0); 
+1      75    466   code block           466    master_slave_write_hit_cp(1'b1, 32'h87654321, 32'hDEADBEEF, 1'b1); 
+1      76    467   code block           467    master_slave_read_hit   (1'b1, 32'h87654321, 32'hDEADBEEF, 1'b0); 
+1      77    469   code block           469    sys_ready_i = 1'b0;            
+1      78    470   code block           470    #10;                           
+1      79    485   code block           485    master_slave_write_read(1'b1, 32'h9ABCDEF0, 32'h12345678, 1'b1); 
+1      80    488   code block           488    master_slave_write_read(1'b1, 32'h12345678, 32'h9ABCDEF0, 1'b0); 
+1      81    489   code block           489    master_slave_write_read(1'b1, 32'h9ABCDEF0, 32'h12345678, 1'b0); 
+1      82    492   code block           492    sys_ready_i = 1'b0;            
+1      83    493   code block           493    #10;                           
+1      84    511   code block           511    master_slave_write_read_cp(1'b1, 32'h9ABCDEF1, 32'h12345678, 1'b1); 
+1      85    514   code block           514    master_slave_write_read_cp(1'b1, 32'h12345678, 32'h9ABCDEF1, 1'b0); 
+1      86    515   code block           515    master_slave_write_read_cp(1'b1, 32'h9ABCDEF1, 32'h12345678, 1'b0); 
+1      87    518   code block           518    master_slave_write_read    (1'b1, 32'h12345678, 32'hBEEFDEEE, 1'b1); // 
+1      88    520   code block           520    master_slave_write_read    (1'b1, 32'h12345678, 32'hBEEFDEEE, 1'b0); // 
+1      89    521   code block           521    sys_ready_i = 1'b0;            
+
+</PRE>
+<A NAME="_Expressioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Expression Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR><B>Number of covered expressions: </B>7 of 9<BR>
+<B>Number of uncovered expressions: </B>2 of 9<BR>
+<B>Number of excluded expressions: </B>0<BR>
+<B>Number of unreachable expressions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+index  | grade         | line   | expression                                         
+-------------------------------------------------------------------------------------
+1.1    | 60.00% (3/5)  | 369    | ((psel && penable) && (! pwrite)) && pready        
+2.1    | 100.00% (4/4) | 423    | (psel && penable) && (! pwrite)                    
+
+<B>index: </B><B>1.1</B><B> grade: </B><B>60.00% (3/5)</B><B> line: </B><B>369</B><B> source: </B><B>if (psel && penable && !pwrite && pready) begin</B>
+
+((psel && penable) && (! pwrite)) && pready<BR>
+  <B><</B><B>1</B>-<B>></B>    <B><</B>--<B>2</B>--<B>></B>        <B><</B>-<B>3</B>--<B>></B>      <B><</B>-<B>4</B>--<B>></B>
+
+index     | hit   | rval | &lt;1&gt; &lt;2&gt; &lt;3&gt; &lt;4&gt; 
+-------------------------------------------
+1.1.1     | 1     | 1    | 1   1   0   1   
+1.1.2     | 0     | 0    | -   -   -   0   
+1.1.3     | 1     | 0    | -   -   1   -   
+1.1.4     | 1     | 0    | -   0   -   -   
+1.1.5     | 0     | 0    | 0   -   -   -   
+
+<B>index: </B><B>2.1</B><B> grade: </B><B>100.00% (4/4)</B><B> line: </B><B>423</B><B> source: </B><B>if(psel && penable && !pwrite) begin</B>
+
+(psel && penable) && (! pwrite)<BR>
+ <B><</B><B>1</B>-<B>></B>    <B><</B>--<B>2</B>--<B>></B>        <B><</B>-<B>3</B>--<B>></B>
+
+index     | hit   | rval | &lt;1&gt; &lt;2&gt; &lt;3&gt; 
+---------------------------------------
+2.1.1     | 1     | 1    | 1   1   0   
+2.1.2     | 1     | 0    | -   -   1   
+2.1.3     | 1     | 0    | -   0   -   
+2.1.4     | 1     | 0    | 0   -   -   
+
+
+</PRE>
+<A NAME="_Togglecov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Toggle Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR><B>Number of covered signal bits: </B>137 of 169<BR>
+<B>Number of uncovered signal bits: </B>32 of 169<BR>
+<B>Number of excluded signal bits: </B>0<BR>
+<B>Number of unreachable signal bits: </B>0<BR>
+<B>Number of signal bits partially toggled(rise): </B>19 of 169<BR>
+<B>Number of signal bits partially toggled(fall): </B>0 of 169<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          pclk                      
+0          1          0          presetn                   
+1          1          1          psel                      
+1          1          1          penable                   
+1          1          1          paddr[31]                 
+0          0          0          paddr[30]                 
+0          0          0          paddr[29]                 
+1          1          1          paddr[28]                 
+1          1          1          paddr[27]                 
+1          1          1          paddr[26]                 
+0          1          0          paddr[25]                 
+1          1          1          paddr[24]                 
+1          1          1          paddr[23]                 
+1          1          1          paddr[22]                 
+0          1          0          paddr[21]                 
+1          1          1          paddr[20]                 
+1          1          1          paddr[19]                 
+0          1          0          paddr[18]                 
+0          0          0          paddr[17]                 
+1          1          1          paddr[16]                 
+1          1          1          paddr[15]                 
+0          1          0          paddr[14]                 
+0          0          0          paddr[13]                 
+1          1          1          paddr[12]                 
+1          1          1          paddr[11]                 
+1          1          1          paddr[10]                 
+0          1          0          paddr[9]                  
+1          1          1          paddr[8]                  
+1          1          1          paddr[7]                  
+1          1          1          paddr[6]                  
+0          1          0          paddr[5]                  
+1          1          1          paddr[4]                  
+1          1          1          paddr[3]                  
+0          0          0          paddr[2]                  
+0          0          0          paddr[1]                  
+1          1          1          paddr[0]                  
+1          1          1          pwrite                    
+1          1          1          pwdata[31]                
+1          1          1          pwdata[30]                
+0          1          0          pwdata[29]                
+1          1          1          pwdata[28]                
+1          1          1          pwdata[27]                
+1          1          1          pwdata[26]                
+0          1          0          pwdata[25]                
+1          1          1          pwdata[24]                
+1          1          1          pwdata[23]                
+1          1          1          pwdata[22]                
+0          1          0          pwdata[21]                
+1          1          1          pwdata[20]                
+1          1          1          pwdata[19]                
+0          1          0          pwdata[18]                
+0          1          0          pwdata[17]                
+1          1          1          pwdata[16]                
+1          1          1          pwdata[15]                
+1          1          1          pwdata[14]                
+1          1          1          pwdata[13]                
+1          1          1          pwdata[12]                
+1          1          1          pwdata[11]                
+1          1          1          pwdata[10]                
+0          1          0          pwdata[9]                 
+1          1          1          pwdata[8]                 
+1          1          1          pwdata[7]                 
+1          1          1          pwdata[6]                 
+0          1          0          pwdata[5]                 
+1          1          1          pwdata[4]                 
+1          1          1          pwdata[3]                 
+1          1          1          pwdata[2]                 
+1          1          1          pwdata[1]                 
+1          1          1          pwdata[0]                 
+1          1          1          prdata[31]                
+1          1          1          prdata[30]                
+1          1          1          prdata[29]                
+1          1          1          prdata[28]                
+1          1          1          prdata[27]                
+1          1          1          prdata[26]                
+0          1          0          prdata[25]                
+1          1          1          prdata[24]                
+1          1          1          prdata[23]                
+1          1          1          prdata[22]                
+0          1          0          prdata[21]                
+1          1          1          prdata[20]                
+1          1          1          prdata[19]                
+0          1          0          prdata[18]                
+1          1          1          prdata[17]                
+1          1          1          prdata[16]                
+1          1          1          prdata[15]                
+1          1          1          prdata[14]                
+1          1          1          prdata[13]                
+1          1          1          prdata[12]                
+1          1          1          prdata[11]                
+1          1          1          prdata[10]                
+0          1          0          prdata[9]                 
+1          1          1          prdata[8]                 
+1          1          1          prdata[7]                 
+1          1          1          prdata[6]                 
+0          1          0          prdata[5]                 
+1          1          1          prdata[4]                 
+1          1          1          prdata[3]                 
+1          1          1          prdata[2]                 
+1          1          1          prdata[1]                 
+1          1          1          prdata[0]                 
+1          1          1          sys_ready_i               
+1          1          1          sys_addr_i[31]            
+0          0          0          sys_addr_i[30]            
+0          0          0          sys_addr_i[29]            
+1          1          1          sys_addr_i[28]            
+1          1          1          sys_addr_i[27]            
+1          1          1          sys_addr_i[26]            
+1          1          1          sys_addr_i[25]            
+1          1          1          sys_addr_i[24]            
+1          1          1          sys_addr_i[23]            
+1          1          1          sys_addr_i[22]            
+1          1          1          sys_addr_i[21]            
+1          1          1          sys_addr_i[20]            
+1          1          1          sys_addr_i[19]            
+1          1          1          sys_addr_i[18]            
+0          0          0          sys_addr_i[17]            
+1          1          1          sys_addr_i[16]            
+1          1          1          sys_addr_i[15]            
+1          1          1          sys_addr_i[14]            
+0          0          0          sys_addr_i[13]            
+1          1          1          sys_addr_i[12]            
+1          1          1          sys_addr_i[11]            
+1          1          1          sys_addr_i[10]            
+1          1          1          sys_addr_i[9]             
+1          1          1          sys_addr_i[8]             
+1          1          1          sys_addr_i[7]             
+1          1          1          sys_addr_i[6]             
+1          1          1          sys_addr_i[5]             
+1          1          1          sys_addr_i[4]             
+1          1          1          sys_addr_i[3]             
+0          0          0          sys_addr_i[2]             
+0          0          0          sys_addr_i[1]             
+1          1          1          sys_addr_i[0]             
+1          1          1          sys_data_i[31]            
+1          1          1          sys_data_i[30]            
+1          1          1          sys_data_i[29]            
+1          1          1          sys_data_i[28]            
+1          1          1          sys_data_i[27]            
+1          1          1          sys_data_i[26]            
+1          1          1          sys_data_i[25]            
+1          1          1          sys_data_i[24]            
+1          1          1          sys_data_i[23]            
+1          1          1          sys_data_i[22]            
+1          1          1          sys_data_i[21]            
+1          1          1          sys_data_i[20]            
+1          1          1          sys_data_i[19]            
+1          1          1          sys_data_i[18]            
+1          1          1          sys_data_i[17]            
+1          1          1          sys_data_i[16]            
+1          1          1          sys_data_i[15]            
+1          1          1          sys_data_i[14]            
+1          1          1          sys_data_i[13]            
+1          1          1          sys_data_i[12]            
+1          1          1          sys_data_i[11]            
+1          1          1          sys_data_i[10]            
+1          1          1          sys_data_i[9]             
+1          1          1          sys_data_i[8]             
+1          1          1          sys_data_i[7]             
+1          1          1          sys_data_i[6]             
+1          1          1          sys_data_i[5]             
+1          1          1          sys_data_i[4]             
+1          1          1          sys_data_i[3]             
+1          1          1          sys_data_i[2]             
+1          1          1          sys_data_i[1]             
+1          1          1          sys_data_i[0]             
+1          1          1          sys_write_i               
+0          0          0          pslverr                   
+1          1          1          pready                    
+
+</PRE>
+<A NAME="_Fsmcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Fsm Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>
+<A NAME="_Assertioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Assertion Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR><B>Number of covered assertions: </B>0 of 0<BR>
+<B>Number of uncovered assertions: </B>0 of 0<BR>
+<B>Number of excluded assertions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Finished Failed Assertion                      Line  Source Code                    
+------------------------------------------------------------------------------------
+
+0 items found
+
+</PRE>
+<A NAME="_CoverGroupcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR CoverGroup Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top<BR>
+<B>Type name: </B>top<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/top.v</A><BR><B>Number of covered cover bins: </B>0 of 0<BR>
+<B>Number of uncovered cover bins: </B>0 of 0<BR>
+<B>Number of excluded cover bins: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>

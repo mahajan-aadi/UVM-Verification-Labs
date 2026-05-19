@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INCDIR
+/home/grads/a/aadahajan/CSCE_714/lab-3-mahajan-aadi/examples/sim/rtl
+-DEFINE
+ABVIP_SIM
+-sv
+-assert
+-DEFINE
+TEST1
+-DEFINE
+TEST2
+-DEFINE
+TEST3

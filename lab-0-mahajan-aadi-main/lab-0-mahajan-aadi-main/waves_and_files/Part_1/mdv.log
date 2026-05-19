@@ -1,0 +1,5 @@
+[INFO ] 2026-01-15 05:44:43 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 44607
+[ERROR] 2026-01-15 05:44:44 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-1] - Cannot read directory 'cov_work/scope/ALL'. Check if the directory has read permission, and rerun the command	   
+[ERROR] 2026-01-15 05:44:44 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-2] - Valid model file not found for run directory cov_work/scope/ALL. Specify a valid run directory with correct ucm, ucd files and rerun the command.
+[INFO ] 2026-01-15 05:45:22 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 39987
+[INFO ] 2026-01-15 05:45:45 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 35871

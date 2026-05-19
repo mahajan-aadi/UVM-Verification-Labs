@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-f
+xrun.f
+-define
+TEST2
+-define
+TEST2
+-define
+TEST2
++gui
+-s

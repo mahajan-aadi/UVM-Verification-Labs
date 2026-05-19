@@ -1,0 +1,255 @@
+xrun: 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun	22.03-s012: Started on Feb 14, 2026 at 21:03:13 CST
+xrun
+	-f xrun.f
+		-incdir /home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl
+		-define ABVIP_SIM
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/apb_master.v
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/apb3_monitor.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2_apb_interface.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2_apb3_monitor.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/def_lv2.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/common/addr_segregator_proc.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/lru_block_lv2.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/common/blk_hit_proc_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/common/access_blk_proc_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/common/free_blk_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/common/blk_to_be_accessed_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/addr_segregator_proc_lv2.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/main_func_lv2.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/cache_block_lv2.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/cache_controller_lv2.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv2/cache_wrapper_lv2.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/def_lv1.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/access_blk_snoop_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/addr_segregator_snoop.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/blk_hit_snoop_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/blk_to_be_accessed_snoop_md.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/lru_block_lv1.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/mesi_fsm_lv1.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/main_func_lv1_il.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/main_func_lv1_dl.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_controller_lv1_il.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_controller_lv1_dl.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_block_lv1_il.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_block_lv1_dl.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_wrapper_lv1_il.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_wrapper_lv1_dl.svp
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_lv1_unicore.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/lv1/cache_lv1_ip.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/gold/memory.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/rtl/gold/lrs_arbiter.sv
+		/home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/top.v
+		-input /home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/xrun.tcl
+		-sv
+		-top top
+		-access rwc
+		-assert
+		-coverage A
+		-covoverwrite
+		-covfile ./cov_conf.ccf
+	-define TEST2
+Recompiling... reason: file './top.v' is newer than expected.
+	expected: Sat Feb 14 20:39:42 2026
+	actual:   Sat Feb 14 21:02:50 2026
+file: /home/grads/a/aadahajan/CSCE_714/lab-4-mahajan-aadi/examples/sim/top.v
+	module worklib.top:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+   lv2_apb_interface inst_lv2_apb_if();
+                                   |
+xmelab: *W,CUVWSI (./top.v,106|35): 1 input port was not connected:
+xmelab: (./rtl/lv2_apb_interface.sv,8): pclk
+
+	Top level design units:
+		top
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+	Extracting FSMs for coverage:
+		worklib.apb_master
+			FSM extracted for state register state
+		worklib.apb3_monitor
+		worklib.lv2_apb3_monitor
+		worklib.cache_lv1_unicore
+		worklib.cache_wrapper_lv2
+		worklib.memory
+		worklib.lrs_arbiter
+		worklib.cache_lv1_ip
+		worklib.top
+	Total FSMs extracted = 1
+	Building instance overlay tables: .....
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+............... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.top:v <0x4c68be93>
+			streams:  50, words: 43334
+    reg [DATA_WID - 1 : 0] mem[int];
+                             |
+xmelab: *W,COVUTA (./rtl/gold/memory.sv,24|29): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+xmelab: *W,COVNOEN: By default, toggle coverage is not supported for systemverilog enumerated nets and variables. To enable toggle coverage of these objects, specify the 'set_toggle_scoring -sv_enum' command in the coverage configuration file.
+	Building instance specific data structures.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                46      33
+		Interfaces:              1       1
+		Resolved nets:           3       2
+		Registers:             565     629
+		Scalar wires:          123       -
+		Expanded wires:         16       4
+		Vectored wires:        201       -
+		Named events:            2       2
+		Always blocks:         265     317
+		Initial blocks:         91     117
+		Clocking blocks:         2       2
+		Parallel blocks:         2       2
+		Cont. assignments:     150     132
+		Pseudo assignments:     27      27
+		Assertions:             68      92
+		Covergroup Instances:    0       2
+		Sparse arrays:           3       -
+	Writing initial simulation snapshot: worklib.top:v
+Loading snapshot worklib.top:v .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /opt/coe/cadence/XCELIUM/tools/xcelium/files/xmsimrc
+xcelium> #database -open tr_db -into tr_db -event -default
+xcelium> #probe -create -shm top -all -depth all
+xcelium> database -open waves -into waves.shm -event -default
+Created default SHM database waves
+xcelium> probe -create top -all -memories -depth all -tasks -functions -all -database waves -waveform
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRPSWM: Protected signal was excluded from probing.
+xmsim: *W,PRLDYN: The design contains dynamic objects. The "-all" option excludes dynamic objects to improve performance. To enable probing of dynamic objects the "-all -dynamic" options should be added to the probe command.
+Created probe 1
+xcelium> run 1000 ns
+  ABVIP Version: 11.30-s098
+-------------------------------------------------------------
+Cadence AMBA APB 3 Assertion Monitor Configuration
+  Module:   worklib.apb3_monitor
+  Instance: top.apb_checker
+  ABUS_WIDTH:                32
+  DBUS_WIDTH:                32
+  COVERAGE_ON:                1
+  COVERGROUPS_ON:             1
+  MAX_WAIT_CYCLES_ON:         0
+  RST_CHECKS_ON:              0
+  RECM_CHECKS_ON:             1
+  XCHECKS_ON:                 0
+-------------------------------------------------------------
+  ABVIP Version: 11.30-s098
+-------------------------------------------------------------
+Cadence AMBA APB 3 Assertion Monitor Configuration
+  Module:   worklib.lv2_apb3_monitor
+  Instance: top.lv2_apb_checker
+  ABUS_WIDTH:                32
+  DBUS_WIDTH:                32
+  COVERAGE_ON:                1
+  COVERGROUPS_ON:             1
+  MAX_WAIT_CYCLES_ON:         0
+  RST_CHECKS_ON:              0
+  RECM_CHECKS_ON:             1
+  XCHECKS_ON:                 0
+-------------------------------------------------------------
+xmsim: *E,ERRSEV (./top.v,425): (time 250 NS).
+top
+ERROR! Data Read and Data supposed to be read are different
+        (psel_o && penable_o && !pwrite_o && pready_i) |-> (prdata_i == sys_data_i);
+                                                                      |
+xmsim: *E,ASRTST (./rtl/apb_master.v,140): (time 250 NS) Assertion top.apbMaster.assert_rdata_check_sys_ready has failed (1 cycles, starting 250 NS)
+xmsim: *E,ERRSEV (./top.v,334): (time 440 NS).
+top.apb_master_slave_trans
+ERROR! APB Master Slave Transaction TIME-OUT without pready assertion!!
+LAB4: TO-DO: 3 - Test Case 2 finished at time                  470
+Ran until 1 US + 0
+xcelium> assertion -summary
+xmsim: *N,PRASRT: Protected assertions are not shown.
+  Disabled Finish Failed   Assertion Name 
+         1      0      0   top.apbMaster.assert_rdata_check_not_sys_ready
+         1      2      1   top.apbMaster.assert_rdata_check_sys_ready
+         1      1      0   top.apb_checker.genCov.cover_access_after_setup_state
+         1      1      0   top.apb_checker.genCov.cover_access_state
+         1      1      0   top.apb_checker.genCov.cover_burst_of_read_transfers
+         1      1      0   top.apb_checker.genCov.cover_burst_of_write_transfers
+         1      0      0   top.apb_checker.genCov.cover_idle_after_access_state
+         1      0      0   top.apb_checker.genCov.cover_idle_after_idle_state
+         1      1      0   top.apb_checker.genCov.cover_idle_state
+         1      1      0   top.apb_checker.genCov.cover_read_after_write_transfer
+         1      1      0   top.apb_checker.genCov.cover_read_transfer
+         1      1      0   top.apb_checker.genCov.cover_setup_after_access_state
+         1      1      0   top.apb_checker.genCov.cover_setup_after_idle_state
+         1      1      0   top.apb_checker.genCov.cover_setup_state
+         1      1      0   top.apb_checker.genCov.cover_write_after_read_transfer
+         1      1      0   top.apb_checker.genCov.cover_write_transfer
+         1      0      0   top.apb_checker.genCov.nnw.cover_read_transfer_with_wait_states
+         1      1      0   top.apb_checker.genCov.nnw.cover_write_transfer_with_wait_states
+         1      1      0   top.apb_checker.genLiveChks.slave_pready_eventually
+         1      0      0   top.apb_checker.genRecmStbChks.master_idle_paddr_stable
+         1      0      0   top.apb_checker.genRecmStbChks.master_idle_pwrite_stable
+         1      1      0   top.apb_checker.genRecmTrnChks.slave_pslverr_last_access
+         1      6      0   top.apb_checker.master_exit_access
+         1      1      0   top.apb_checker.master_never_idle_to_access
+         1      1      0   top.apb_checker.master_never_penable_first_clock
+         1      1      0   top.apb_checker.master_never_penable_without_psel
+         1      7      0   top.apb_checker.master_setup_paddr_stable
+         1      7      0   top.apb_checker.master_setup_psel_stable
+         1      4      0   top.apb_checker.master_setup_pwdata_stable
+         1      7      0   top.apb_checker.master_setup_pwrite_stable
+         1      7      0   top.apb_checker.master_setup_to_access
+         1     83      0   top.apb_checker.stable_checks.master_access_paddr_stable
+         1     83      0   top.apb_checker.stable_checks.master_access_penable_stable
+         1     83      0   top.apb_checker.stable_checks.master_access_psel_stable
+         1     83      0   top.apb_checker.stable_checks.master_access_pwdata_stable
+         1     83      0   top.apb_checker.stable_checks.master_access_pwrite_stable
+         1      1      0   top.lv2_apb_checker.genCov.cover_access_after_setup_state
+         1      1      0   top.lv2_apb_checker.genCov.cover_access_state
+         1      0      0   top.lv2_apb_checker.genCov.cover_burst_of_read_transfers
+         1      0      0   top.lv2_apb_checker.genCov.cover_burst_of_write_transfers
+         1      1      0   top.lv2_apb_checker.genCov.cover_idle_after_access_state
+         1      1      0   top.lv2_apb_checker.genCov.cover_idle_after_idle_state
+         1      1      0   top.lv2_apb_checker.genCov.cover_idle_state
+         1      0      0   top.lv2_apb_checker.genCov.cover_read_after_write_transfer
+         1      1      0   top.lv2_apb_checker.genCov.cover_read_transfer
+         1      0      0   top.lv2_apb_checker.genCov.cover_setup_after_access_state
+         1      1      0   top.lv2_apb_checker.genCov.cover_setup_after_idle_state
+         1      1      0   top.lv2_apb_checker.genCov.cover_setup_state
+         1      0      0   top.lv2_apb_checker.genCov.cover_write_after_read_transfer
+         1      0      0   top.lv2_apb_checker.genCov.cover_write_transfer
+         1      1      0   top.lv2_apb_checker.genCov.nnw.cover_read_transfer_with_wait_states
+         1      0      0   top.lv2_apb_checker.genCov.nnw.cover_write_transfer_with_wait_states
+         1      1      0   top.lv2_apb_checker.genLiveChks.slave_pready_eventually
+         1      1      0   top.lv2_apb_checker.genRecmTrnChks.slave_pslverr_last_access
+         1      1      0   top.lv2_apb_checker.master_exit_access
+         1     90      0   top.lv2_apb_checker.master_never_idle_to_access
+         1      1      0   top.lv2_apb_checker.master_never_penable_first_clock
+         1      1      0   top.lv2_apb_checker.master_never_penable_without_psel
+         1      1      0   top.lv2_apb_checker.master_setup_paddr_stable
+         1      1      0   top.lv2_apb_checker.master_setup_psel_stable
+         1      0      0   top.lv2_apb_checker.master_setup_pwdata_stable
+         1      1      0   top.lv2_apb_checker.master_setup_pwrite_stable
+         1      1      0   top.lv2_apb_checker.master_setup_to_access
+         1      5      0   top.lv2_apb_checker.stable_checks.master_access_paddr_stable
+         1      5      0   top.lv2_apb_checker.stable_checks.master_access_penable_stable
+         1      5      0   top.lv2_apb_checker.stable_checks.master_access_psel_stable
+         1      0      0   top.lv2_apb_checker.stable_checks.master_access_pwdata_stable
+         1      5      0   top.lv2_apb_checker.stable_checks.master_access_pwrite_stable
+  Total Assertions = 68,  Failing Assertions = 1,  Unchecked Assertions = 15
+  Assertion summary at time 1 US + 0
+xcelium> #exit
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  top(top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_72a7363f_2f853508.ucm
+  data               :  ./cov_work/scope/test/icc_72a7363f_2f853508.ucd
+TOOL:	xrun	22.03-s012: Exiting on Feb 14, 2026 at 21:03:44 CST  (total: 00:00:31)

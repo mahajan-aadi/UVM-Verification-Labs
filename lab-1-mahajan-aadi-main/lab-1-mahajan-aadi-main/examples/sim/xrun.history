@@ -1,0 +1,2 @@
+s1(24Jan2026:18:58:43):  xrun -f xrun.f 
+s2(24Jan2026:18:59:06):  xrun -f xrun.f +gui 

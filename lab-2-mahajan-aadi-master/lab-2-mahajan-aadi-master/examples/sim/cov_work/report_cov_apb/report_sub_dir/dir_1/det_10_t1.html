@@ -1,0 +1,411 @@
+<HTML>
+<HEAD>
+<link type="text/css" rel="stylesheet" href="../../imc.css"></link>
+<script type="text/javascript" src="../../sortable.js"></script>
+<TITLE>IMC Report: cov_work/report_cov_apb</TITLE></HEAD>
+<BODY>
+<A NAME="_topcov"></A>
+<P class="summary_title">Coverage   Summary Report, Instance-Based</P>
+
+<P class="fs"><A STYLE="float: left" class="namet" HREF="../../index.html">Top Level Summary</A><A STYLE="float: right" class="namet" HREF="../../legend.html">Legend and Help</A></P>
+<BR>
+<TABLE class="detail_header"><TR class="detail"><TD>
+
+<B>Instance name: </B><A HREF="../dir_1/summ_0_t1.html" class="namet">top</A>.apb_memory<BR>
+
+<B>Type name: </B>apb3_slave<BR>
+
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR>
+
+</TD></TR></TABLE>
+
+<BR>
+<P class="subtitle">Coverage Summary Report, Instance-Based</P>
+<TABLE class="sortable sml summary_table" id="totalTable">
+
+
+<TR><TH class="wht">Block</TH>
+<TH class="wht">Expression</TH>
+<TH class="wht">Toggle</TH>
+<TH class="wht">Statement</TH>
+<TH class="wht">Fsm</TH>
+<TH class="wht">Fsm Covered</TH>
+<TH class="wht">Assertion</TH>
+<TH class="wht">CoverGroup</TH>
+<TH class="wht">CoverGroup Covered</TH>
+<TH class="wht">name</TH>
+
+</TR>
+
+<TR><TD class="range85to89"><A HREF="#_Blockcov">86.67%&nbsp;(13/15)</A></TD>
+<TD class="range65to69"><A HREF="#_Expressioncov">66.67%&nbsp;(2/3)</A></TD>
+<TD class="range40to44"><A HREF="#_Togglecov">40.19%&nbsp;(84/209)</A></TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="rangenone">n/a</TD>
+<TD class="namecell">apb_memory</TD>
+
+</TR>
+
+
+</TABLE>
+<BR><BR><A NAME="_Blockcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Block Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR><B>Number of covered blocks: </B>13 of 15<BR>
+<B>Number of uncovered blocks: </B>2 of 15<BR>
+<B>Number of excluded blocks: </B>0<BR>
+<B>Number of unreachable blocks: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Count  Block Line  Kind                 Origin Source Code                    
+------------------------------------------------------------------------------
+1      1     49    code block           49     always_ff @(posedge pclk or negedge presetn) begin : flops 
+1      2     50    true part of         50     if (!presetn) begin            
+1      3     53    false part of        50     else if (presetn && out_of_reset) begin 
+1      4     53    true part of         53     else if (presetn && out_of_reset) begin 
+1      5     56    false part of        53     else begin                     
+1      6     75    code block           75     always @(posedge pclk) begin   
+0      7     81    true part of         81     if(error_state) begin   // APB Protocol error 
+1      8     81    implicit else        81     if(error_state) begin   // APB Protocol error 
+1      9     85    code block           85     if(mem_rd & access_state) begin   // read 
+1      10    85    true part of         85     if(mem_rd & access_state) begin   // read 
+1      11    86    true part of         86     if(mem.exists(addr_bus_lv2_mem_in)) begin 
+0      12    90    false part of        86     else begin                     
+1      13    95    false part of        85     else if(mem_wr & access_state) begin 
+1      14    95    true part of         95     else if(mem_wr & access_state) begin 
+1      15    95    implicit else        95     else if(mem_wr & access_state) begin 
+
+</PRE>
+<A NAME="_Expressioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Expression Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR><B>Number of covered expressions: </B>2 of 3<BR>
+<B>Number of uncovered expressions: </B>1 of 3<BR>
+<B>Number of excluded expressions: </B>0<BR>
+<B>Number of unreachable expressions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+index  | grade         | line   | expression                                         
+-------------------------------------------------------------------------------------
+1.1    | 66.67% (2/3)  | 53     | presetn && out_of_reset                            
+
+<B>index: </B><B>1.1</B><B> grade: </B><B>66.67% (2/3)</B><B> line: </B><B>53</B><B> source: </B><B>else if (presetn && out_of_reset) begin</B>
+
+presetn && out_of_reset<BR>
+<B><</B>--<B>1</B>--<B>></B>    <B><</B>----<B>2</B>-----<B>></B>
+
+index     | hit   | &lt;1&gt; &lt;2&gt; 
+---------------------------- '&&'
+1.1.1     | 0     | 0   -   
+1.1.2     | 1     | -   0   
+1.1.3     | 1     | 1   1   
+
+
+</PRE>
+<A NAME="_Togglecov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Toggle Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR><B>Number of covered signal bits: </B>84 of 209<BR>
+<B>Number of uncovered signal bits: </B>125 of 209<BR>
+<B>Number of excluded signal bits: </B>0<BR>
+<B>Number of unreachable signal bits: </B>0<BR>
+<B>Number of signal bits partially toggled(rise): </B>49 of 209<BR>
+<B>Number of signal bits partially toggled(fall): </B>1 of 209<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          pclk                      
+0          1          0          presetn                   
+1          1          1          paddr[31]                 
+0          0          0          paddr[30]                 
+0          0          0          paddr[29]                 
+0          1          0          paddr[28]                 
+1          1          1          paddr[27]                 
+0          0          0          paddr[26]                 
+0          1          0          paddr[25]                 
+0          0          0          paddr[24]                 
+1          1          1          paddr[23]                 
+0          0          0          paddr[22]                 
+0          1          0          paddr[21]                 
+0          1          0          paddr[20]                 
+1          1          1          paddr[19]                 
+0          1          0          paddr[18]                 
+0          0          0          paddr[17]                 
+0          0          0          paddr[16]                 
+1          1          1          paddr[15]                 
+0          1          0          paddr[14]                 
+0          0          0          paddr[13]                 
+0          1          0          paddr[12]                 
+1          1          1          paddr[11]                 
+0          1          0          paddr[10]                 
+0          1          0          paddr[9]                  
+0          0          0          paddr[8]                  
+1          1          1          paddr[7]                  
+0          1          0          paddr[6]                  
+0          1          0          paddr[5]                  
+0          1          0          paddr[4]                  
+1          1          1          paddr[3]                  
+0          0          0          paddr[2]                  
+0          0          0          paddr[1]                  
+0          0          0          paddr[0]                  
+1          1          1          psel                      
+1          1          1          penable                   
+1          1          1          pwrite                    
+1          1          1          pwdata[31]                
+0          0          0          pwdata[30]                
+0          0          0          pwdata[29]                
+0          1          0          pwdata[28]                
+1          1          1          pwdata[27]                
+0          0          0          pwdata[26]                
+0          1          0          pwdata[25]                
+0          0          0          pwdata[24]                
+1          1          1          pwdata[23]                
+0          0          0          pwdata[22]                
+0          1          0          pwdata[21]                
+0          1          0          pwdata[20]                
+1          1          1          pwdata[19]                
+0          1          0          pwdata[18]                
+0          0          0          pwdata[17]                
+0          0          0          pwdata[16]                
+1          1          1          pwdata[15]                
+0          1          0          pwdata[14]                
+0          0          0          pwdata[13]                
+0          1          0          pwdata[12]                
+1          1          1          pwdata[11]                
+0          1          0          pwdata[10]                
+0          1          0          pwdata[9]                 
+0          0          0          pwdata[8]                 
+1          1          1          pwdata[7]                 
+0          1          0          pwdata[6]                 
+0          1          0          pwdata[5]                 
+0          1          0          pwdata[4]                 
+1          1          1          pwdata[3]                 
+0          0          0          pwdata[2]                 
+0          0          0          pwdata[1]                 
+0          0          0          pwdata[0]                 
+1          1          1          pready                    
+1          1          1          prdata[31]                
+0          0          0          prdata[30]                
+0          0          0          prdata[29]                
+1          1          1          prdata[28]                
+1          1          1          prdata[27]                
+0          0          0          prdata[26]                
+1          1          1          prdata[25]                
+0          0          0          prdata[24]                
+1          1          1          prdata[23]                
+0          0          0          prdata[22]                
+1          1          1          prdata[21]                
+1          1          1          prdata[20]                
+1          1          1          prdata[19]                
+1          1          1          prdata[18]                
+0          0          0          prdata[17]                
+0          0          0          prdata[16]                
+1          1          1          prdata[15]                
+1          1          1          prdata[14]                
+0          0          0          prdata[13]                
+1          1          1          prdata[12]                
+1          1          1          prdata[11]                
+1          1          1          prdata[10]                
+1          1          1          prdata[9]                 
+0          0          0          prdata[8]                 
+1          1          1          prdata[7]                 
+1          1          1          prdata[6]                 
+1          1          1          prdata[5]                 
+1          1          1          prdata[4]                 
+1          1          1          prdata[3]                 
+0          0          0          prdata[2]                 
+0          0          0          prdata[1]                 
+0          0          0          prdata[0]                 
+0          0          0          pslverr                   
+1          1          1          mem_rd                    
+1          1          1          mem_wr                    
+1          1          1          addr_bus_lv2_mem_in[31]   
+0          0          0          addr_bus_lv2_mem_in[30]   
+0          0          0          addr_bus_lv2_mem_in[29]   
+0          1          0          addr_bus_lv2_mem_in[28]   
+1          1          1          addr_bus_lv2_mem_in[27]   
+0          0          0          addr_bus_lv2_mem_in[26]   
+0          1          0          addr_bus_lv2_mem_in[25]   
+0          0          0          addr_bus_lv2_mem_in[24]   
+1          1          1          addr_bus_lv2_mem_in[23]   
+0          0          0          addr_bus_lv2_mem_in[22]   
+0          1          0          addr_bus_lv2_mem_in[21]   
+0          1          0          addr_bus_lv2_mem_in[20]   
+1          1          1          addr_bus_lv2_mem_in[19]   
+0          1          0          addr_bus_lv2_mem_in[18]   
+0          0          0          addr_bus_lv2_mem_in[17]   
+0          0          0          addr_bus_lv2_mem_in[16]   
+1          1          1          addr_bus_lv2_mem_in[15]   
+0          1          0          addr_bus_lv2_mem_in[14]   
+0          0          0          addr_bus_lv2_mem_in[13]   
+0          1          0          addr_bus_lv2_mem_in[12]   
+1          1          1          addr_bus_lv2_mem_in[11]   
+0          1          0          addr_bus_lv2_mem_in[10]   
+0          1          0          addr_bus_lv2_mem_in[9]    
+0          0          0          addr_bus_lv2_mem_in[8]    
+1          1          1          addr_bus_lv2_mem_in[7]    
+0          1          0          addr_bus_lv2_mem_in[6]    
+0          1          0          addr_bus_lv2_mem_in[5]    
+0          1          0          addr_bus_lv2_mem_in[4]    
+1          1          1          addr_bus_lv2_mem_in[3]    
+0          0          0          addr_bus_lv2_mem_in[2]    
+0          0          0          addr_bus_lv2_mem_in[1]    
+0          0          0          addr_bus_lv2_mem_in[0]    
+1          1          1          data_bus_lv2_mem_in[31]   
+0          0          0          data_bus_lv2_mem_in[30]   
+0          0          0          data_bus_lv2_mem_in[29]   
+0          1          0          data_bus_lv2_mem_in[28]   
+1          1          1          data_bus_lv2_mem_in[27]   
+0          0          0          data_bus_lv2_mem_in[26]   
+0          1          0          data_bus_lv2_mem_in[25]   
+0          0          0          data_bus_lv2_mem_in[24]   
+1          1          1          data_bus_lv2_mem_in[23]   
+0          0          0          data_bus_lv2_mem_in[22]   
+0          1          0          data_bus_lv2_mem_in[21]   
+0          1          0          data_bus_lv2_mem_in[20]   
+1          1          1          data_bus_lv2_mem_in[19]   
+0          1          0          data_bus_lv2_mem_in[18]   
+0          0          0          data_bus_lv2_mem_in[17]   
+0          0          0          data_bus_lv2_mem_in[16]   
+1          1          1          data_bus_lv2_mem_in[15]   
+0          1          0          data_bus_lv2_mem_in[14]   
+0          0          0          data_bus_lv2_mem_in[13]   
+0          1          0          data_bus_lv2_mem_in[12]   
+1          1          1          data_bus_lv2_mem_in[11]   
+0          1          0          data_bus_lv2_mem_in[10]   
+0          1          0          data_bus_lv2_mem_in[9]    
+0          0          0          data_bus_lv2_mem_in[8]    
+1          1          1          data_bus_lv2_mem_in[7]    
+0          1          0          data_bus_lv2_mem_in[6]    
+0          1          0          data_bus_lv2_mem_in[5]    
+0          1          0          data_bus_lv2_mem_in[4]    
+1          1          1          data_bus_lv2_mem_in[3]    
+0          0          0          data_bus_lv2_mem_in[2]    
+0          0          0          data_bus_lv2_mem_in[1]    
+0          0          0          data_bus_lv2_mem_in[0]    
+1          1          1          data_bus_lv2_mem_out[31]  
+0          0          0          data_bus_lv2_mem_out[30]  
+0          0          0          data_bus_lv2_mem_out[29]  
+1          1          1          data_bus_lv2_mem_out[28]  
+1          1          1          data_bus_lv2_mem_out[27]  
+0          0          0          data_bus_lv2_mem_out[26]  
+1          1          1          data_bus_lv2_mem_out[25]  
+0          0          0          data_bus_lv2_mem_out[24]  
+1          1          1          data_bus_lv2_mem_out[23]  
+0          0          0          data_bus_lv2_mem_out[22]  
+1          1          1          data_bus_lv2_mem_out[21]  
+1          1          1          data_bus_lv2_mem_out[20]  
+1          1          1          data_bus_lv2_mem_out[19]  
+1          1          1          data_bus_lv2_mem_out[18]  
+0          0          0          data_bus_lv2_mem_out[17]  
+0          0          0          data_bus_lv2_mem_out[16]  
+1          1          1          data_bus_lv2_mem_out[15]  
+1          1          1          data_bus_lv2_mem_out[14]  
+0          0          0          data_bus_lv2_mem_out[13]  
+1          1          1          data_bus_lv2_mem_out[12]  
+1          1          1          data_bus_lv2_mem_out[11]  
+1          1          1          data_bus_lv2_mem_out[10]  
+1          1          1          data_bus_lv2_mem_out[9]   
+0          0          0          data_bus_lv2_mem_out[8]   
+1          1          1          data_bus_lv2_mem_out[7]   
+1          1          1          data_bus_lv2_mem_out[6]   
+1          1          1          data_bus_lv2_mem_out[5]   
+1          1          1          data_bus_lv2_mem_out[4]   
+1          1          1          data_bus_lv2_mem_out[3]   
+0          0          0          data_bus_lv2_mem_out[2]   
+0          0          0          data_bus_lv2_mem_out[1]   
+0          0          0          data_bus_lv2_mem_out[0]   
+1          1          1          data_in_bus_lv2_mem       
+1          1          1          mem_wr_done               
+0          0          0          mem_err                   
+0          0          1          out_of_reset              
+1          1          1          idle_state                
+1          1          1          setup_state               
+1          1          1          access_state              
+0          0          0          error_state               
+
+</PRE>
+<A NAME="_Fsmcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Fsm Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>
+<A NAME="_Assertioncov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR Assertion Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR><B>Number of covered assertions: </B>0 of 0<BR>
+<B>Number of uncovered assertions: </B>0 of 0<BR>
+<B>Number of excluded assertions: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+Finished Failed Assertion                      Line  Source Code                    
+------------------------------------------------------------------------------------
+
+0 items found
+
+</PRE>
+<A NAME="_CoverGroupcov"></A>
+<P class="detail_title">     Covered+Uncovered+Excluded+UNR CoverGroup Detail Report, Instance Based</P>
+<P class="fs"><A STYLE="float: right" class="namet" HREF="#_topcov">To Top</A></P><BR>
+
+<TABLE class="detail_header"><TR class="detail"><TD>
+<B>Instance name: </B>top.apb_memory<BR>
+<B>Type name: </B>apb3_slave<BR>
+<B>File name: </B><A HREF="/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv" TARGET="_blank">/home/grads/a/aadahajan/CSCE_714/lab-2-mahajan-aadi/examples/sim/rtl/apb3_slave.sv</A><BR><B>Number of covered cover bins: </B>0 of 0<BR>
+<B>Number of uncovered cover bins: </B>0 of 0<BR>
+<B>Number of excluded cover bins: </B>0<BR>
+
+
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<PRE class="detail_report_text">
+
+0 items found
+
+</PRE>
